@@ -45,7 +45,7 @@ toplam birkaç GB disk gerekir. Yerel kopyalar için ortam değişkenleri: `MCRC
 
 Eğitilmiş **kararlılık kolu**: ProteinGym kararlılık deneylerinin 56 panelinde, F4 özellik kümesiyle (üç dil modeli skoru, ikame bilgisi, yapı bağlamı), küme bazlı seçimle eğitilmiş ağaç tabanlı topluluk (ExtraTrees/HistGradientBoosting, 3 tohum).
 Benchmark'ta kararlılık deneylerinde hazır skoru geçti (Δρ +0,165), **aktiviteye aktarılamadı (−0,035)**; bu yüzden MCR-C için bir *hipotez kolu*dur ve MCR-C etiketleri görüldükten sonra kurulmuştur (doğrulama sayılmaz).
-Eğitim kodu `tools/train_final.py`, motoru `vendor/scale/engine.py`; eğitim verileri (ProteinGym vb.) depoda yoktur.
+Eğitim mantığı `tools/train_final.py` ve `vendor/scale/engine.py` içindedir, ancak `train_final.py` ana çalışma klasöründeki `r1_run.py` ve `r4_run.py` betiklerine ve D: yollarına bağlıdır; **bu depodan çalışmaz**, yalnız eğitimin nasıl yapıldığını belgeler. Eğitim verileri (ProteinGym vb.) depoda yoktur, bu yüzden model bu depodan yeniden üretilemez.
 `joblib` dosyaları pickle içerir: **yalnız güvendiğiniz kaynaktan yükleyin**. Sürüm: scikit-learn 1.7.2.
 
 ## Neler ölçüldü (özet; ayrıntı defterde ve `docs/`'ta)
@@ -92,7 +92,7 @@ veya sayfa dosyasını büyütmek. Kontrol: Görev Yöneticisi → Performans �
 | `models/` | eğitilmiş kararlılık modeli, alan referansı |
 | `results/` | MCR-C çıktısı (`mcrc_run/`), geriye dönük sıra tablosu, bağımsız sınav tabloları (`benchmark/`) |
 | `notebooks/` | 01: sonuçlar (GPU yok), 02: boru hattı (GPU) |
-| `docs/` | sistem ve neden belgesi (PDF), araç README'si, protokol değişikliği v8.0 ve mühür özetleri, `ai_log.md`, `decisions.md` |
+| `docs/` | **kod rehberi (PDF: `MCR-C_Kod_Rehberi.pdf`, kodu inceleyecek kişi için önce bunu okuyun)**, sistem ve neden belgesi (PDF), araç README'si, protokol değişikliği v8.0 ve mühür özetleri, `ai_log.md`, `decisions.md` |
 | `tests/` | birim testleri (ProteinMPNN ve GPU testleri `--runslow` ile) |
 
 Ayrıntılı araç belgesi: `docs/ARAC_README.md`, şartname: `SPEC.md`.
