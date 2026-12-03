@@ -1,0 +1,4 @@
+dosya: D:/ISEF2/mcrc_scale/protocol_amendments_v7_8.md
+sha256: c3a20234bef34476f2e37ad319891a49b2c96bd17150814f10838d95a792ad0b
+sistem_saati_iso: 2026-11-30T18:10:29+03:00
+not: Muhur v7.8 betigi yazilmadan/calistirilmadan once atildi.

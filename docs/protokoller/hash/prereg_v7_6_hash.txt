@@ -1,0 +1,4 @@
+dosya: D:/ISEF2/mcrc_scale/protocol_amendments_v7_6.md
+sha256: 04da761e22e94180f05eee9f1e290cb7c3d835f13bccd675f47d35f38f45d4d1
+sistem_saati_iso: 2026-11-30T16:19:01+03:00
+not: Muhur v7.6 betikleri yazilmadan/calistirilmadan once atildi (yalniz v7.5 satir dosyalari ve protokol okundu).

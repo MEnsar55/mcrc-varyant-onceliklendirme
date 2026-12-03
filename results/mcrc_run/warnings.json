@@ -1,0 +1,47 @@
+[
+ {
+  "code": "LONG_SEQUENCE",
+  "level": "info",
+  "message": "Tam dizi 1219 kalıntı (ESM sınırı 1022); yalnızca 550–1219 bölgesi puanlandı, bağlam kesilmiştir."
+ },
+ {
+  "code": "BOUNDARY_REGION",
+  "level": "info",
+  "message": "380 varyant bölgenin ilk/son 10 kalıntısında; sınır etkisi ve yapı belirsizliği nedeniyle önerilmeden önce kontrol edilmelidir."
+ },
+ {
+  "code": "UNVALIDATED_TARGET",
+  "level": "warn",
+  "message": "Kararlılık kolu kararlılık deneylerinde hazır skoru geçti (benchmark) ama aktivite deneylerinde geçmedi; aktivite için kanıtlanmamış bir hipotez koludur."
+ },
+ {
+  "code": "SUBSTRATE_NOT_MODELED",
+  "level": "info",
+  "message": "Substrat/kofaktör kimyası modellenmez; yalnızca girilen/anotlanan kalıntılara uzaklık ve elektrostatik bağlam hesaplanır."
+ },
+ {
+  "code": "SMALL_VALIDATION",
+  "level": "warn",
+  "message": "Doğrulama kanıtı sınırlıdır: MCR-C'de yayınlanmış veri 5 iyileştiren (3 konum, tek laboratuvar) ve 7 tekli ölü varyanttan ibarettir; benchmark'ta hazır skor şansın üstündedir, öğrenen katmanın katkısı gösterilememiştir. Sonuçlar ilk tur ölçümüyle sınanmalıdır."
+ },
+ {
+  "code": "PLM_LEAKAGE_POSSIBLE",
+  "level": "info",
+  "message": "Dil modelleri ön eğitimde bu enzim ailesini görmüş olabilir; yayınlanmış varyantlarla uyum bu nedenle kanıt sayılmaz."
+ },
+ {
+  "code": "ESM1V_SINGLE_MODEL",
+  "level": "info",
+  "message": "ESM-1v için tek kontrol noktası (seed 1) kullanıldı; yayınlardaki 5'li topluluk değildir."
+ },
+ {
+  "code": "SAPROT_STRUCTURE_SOURCE",
+  "level": "info",
+  "message": "SaProt için yapı kaynağı: AlphaFold DB (tam boy); ProteinGym her hedefin kendi AF2 modelini kullanır, bu fark bazı küçük alanlarda skoru değiştirebilir."
+ },
+ {
+  "code": "ZS4_EVIDENCE_ONLY",
+  "level": "info",
+  "message": "ProteinMPNN sütunları (mpnn_llr, zs4_score, zs4_rank) ek kanıt; yapı tabanlı, kararlılık ağırlıklı, aktivitede kanıtlanmadı. Benchmark'ta ZS4 yalnız ProteinGym'de (ağırlıkla kararlılık) hazır skoru geçti; aktivitede ve EnzyArena'da gösterilemedi. Varsayılan sıralama ve seçim hazır skordur, değişmedi."
+ }
+]

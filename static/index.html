@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mcrc_tool - Varyant önceliklendirme</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <!-- Sabit uyarı bandı: metin SPEC.md'dekiyle birebir aynı olmalıdır. -->
+  <div id="uyari-bandi" role="note">Bu skor aktivite artışını garanti etmez; ilk tur ölçümüyle sınanmalıdır.</div>
+
+  <header id="ust-bilgi">
+    <h1>mcrc_tool <span class="alt-baslik">enzim varyantı önceliklendirme ve ıslak lab karşılaştırması</span></h1>
+    <div class="is-satiri">
+      <label for="is-secici">Seçili iş</label>
+      <select id="is-secici"><option value="">(iş yok)</option></select>
+      <button type="button" id="btn-liste-yenile" class="ikincil">Listeyi yenile</button>
+      <span id="is-durum-etiketi" class="etiket" hidden></span>
+      <span id="mock-etiketi" class="etiket etiket-sahte" hidden>SAHTE VERİ (mock)</span>
+    </div>
+  </header>
+
+  <nav id="sekmeler" role="tablist" aria-label="Ekranlar">
+    <button type="button" class="sekme" role="tab" id="sekme-girdi" data-tab="girdi" aria-controls="panel-girdi">1 Girdi</button>
+    <button type="button" class="sekme" role="tab" id="sekme-durum" data-tab="durum" aria-controls="panel-durum">2 Durum ve uyarılar</button>
+    <button type="button" class="sekme" role="tab" id="sekme-sonuc" data-tab="sonuc" aria-controls="panel-sonuc">3 Sonuç tablosu</button>
+    <button type="button" class="sekme" role="tab" id="sekme-muhur" data-tab="muhur" aria-controls="panel-muhur">4 Mühür ve rapor</button>
+    <button type="button" class="sekme" role="tab" id="sekme-lab" data-tab="lab" aria-controls="panel-lab">5 Islak lab</button>
+    <button type="button" class="sekme" role="tab" id="sekme-tasarim" data-tab="tasarim" aria-controls="panel-tasarim">6 Tasarım hesaplayıcı</button>
+    <button type="button" class="sekme" role="tab" id="sekme-tur2" data-tab="tur2" aria-controls="panel-tur2">7 İkinci tur</button>
+  </nav>
+
+  <main id="icerik">
+    <div id="genel-hata" class="hata-kutusu" role="alert" hidden></div>
+
+    <!-- 1 GİRDİ -->
+    <section class="panel" id="panel-girdi" role="tabpanel" aria-labelledby="sekme-girdi" hidden>
+      <h2>1 Girdi</h2>
+      <form id="form-girdi" novalidate>
+        <fieldset>
+          <legend>Enzim</legend>
+          <div class="alan">
+            <label for="g-ad">İş adı</label>
+            <input type="text" id="g-ad" required placeholder="örn. MCR-C ilk tur">
+          </div>
+          <div class="alan">
+            <label for="g-dizi">Amino asit dizisi</label>
+            <textarea id="g-dizi" rows="4" spellcheck="false" placeholder="MKT... (dizi veya UniProt kimliğinden en az biri gerekli)"></textarea>
+          </div>
+          <div class="alan">
+            <label for="g-uniprot">UniProt kimliği (isteğe bağlı)</label>
+            <input type="text" id="g-uniprot" placeholder="örn. P12345">
+          </div>
+          <div class="satir">
+            <div class="alan">
+              <label for="g-bolge-bas">Bölge başlangıcı</label>
+              <input type="number" id="g-bolge-bas" min="1" step="1">
+            </div>
+            <div class="alan">
+              <label for="g-bolge-son">Bölge sonu</label>
+              <input type="number" id="g-bolge-son" min="1" step="1">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Yapı</legend>
+          <div class="satir">
+            <div class="alan">
+              <label for="g-yapi-kaynak">Yapı kaynağı</label>
+              <select id="g-yapi-kaynak">
+                <option value="alphafold">AlphaFold</option>
+                <option value="upload">Yerel dosya</option>
+              </select>
+            </div>
+            <div class="alan">
+              <label for="g-yapi-yol">Yapı dosyası yolu (yalnız yerel dosyada)</label>
+              <input type="text" id="g-yapi-yol" placeholder="D:\...\yapi.pdb">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Aktif bölge ve temas kalıntıları</legend>
+          <div class="satir">
+            <div class="alan">
+              <label for="g-aktif">Aktif bölge kalıntıları</label>
+              <input type="text" id="g-aktif" placeholder="virgülle: 30, 72, 105">
+            </div>
+            <div class="alan">
+              <label for="g-temas">Temas (bağlanma) kalıntıları</label>
+              <input type="text" id="g-temas" placeholder="virgülle: 28, 31">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Hedef ve liste boyutu</legend>
+          <div class="satir">
+            <div class="alan">
+              <label for="g-hedef">Hedef özellik</label>
+              <select id="g-hedef">
+                <option value="activity">Aktivite</option>
+                <option value="stability">Kararlılık</option>
+              </select>
+            </div>
+            <div class="alan">
+              <label for="g-k">Liste boyutu k</label>
+              <input type="number" id="g-k" min="1" step="1" value="30">
+            </div>
+            <div class="alan">
+              <label for="g-seed">Tohum (seed)</label>
+              <input type="number" id="g-seed" min="0" step="1" value="0">
+            </div>
+          </div>
+          <div class="satir">
+            <div class="alan">
+              <label for="g-kol-zs">Kol: zs_rank</label>
+              <input type="number" id="g-kol-zs" min="0" step="1" value="10">
+            </div>
+            <div class="alan">
+              <label for="g-kol-akt">Kol: activity</label>
+              <input type="number" id="g-kol-akt" min="0" step="1" value="10">
+            </div>
+            <div class="alan">
+              <label for="g-kol-stab">Kol: stab</label>
+              <input type="number" id="g-kol-stab" min="0" step="1" value="5">
+            </div>
+            <div class="alan">
+              <label for="g-kol-rnd">Kol: random</label>
+              <input type="number" id="g-kol-rnd" min="0" step="1" value="5">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset id="kanit-alani">
+          <legend>Ek kanıt (isteğe bağlı)</legend>
+          <label class="onay"><input type="checkbox" id="g-kanit-mpnn"> ProteinMPNN ile ZS4 sütunları ekle (mpnn_llr, zs4_score, zs4_rank)</label>
+          <p class="ipucu" id="g-kanit-etiket">ek kanıt; yapı tabanlı, kararlılık ağırlıklı, aktivitede kanıtlanmadı. Varsayılan sıralamayı ve seçimi değiştirmez.</p>
+          <p class="ipucu" id="g-kanit-not" hidden></p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Süzgeçler</legend>
+          <div class="alan">
+            <label for="g-haric-konum">Dışlanacak konumlar</label>
+            <input type="text" id="g-haric-konum" placeholder="virgülle: 1, 2, 3">
+          </div>
+          <div class="alan">
+            <label for="g-haric-varyant">Dışlanacak varyantlar</label>
+            <input type="text" id="g-haric-varyant" placeholder="virgülle: A12V, G45D">
+          </div>
+          <div class="alan">
+            <label for="g-guvenlik">Güvenlik süzgeci (Å, boş = kapalı)</label>
+            <input type="number" id="g-guvenlik" min="0" step="0.1">
+          </div>
+        </fieldset>
+
+        <div id="girdi-hata" class="hata-kutusu" role="alert" hidden></div>
+        <button type="submit" id="btn-calistir" class="birincil">İşi oluştur ve çalıştır</button>
+      </form>
+    </section>
+
+    <!-- 2 DURUM VE UYARILAR -->
+    <section class="panel" id="panel-durum" role="tabpanel" aria-labelledby="sekme-durum" hidden>
+      <h2>2 Durum ve uyarılar</h2>
+      <p class="bos-mesaj" id="durum-bos">Önce üstteki listeden bir iş seçin veya yeni iş oluşturun.</p>
+      <div id="durum-icerik" hidden>
+        <div class="sahte-kutu" id="durum-sahte" role="note" hidden></div>
+        <div class="ilerleme-kap">
+          <div id="ilerleme" class="ilerleme" role="progressbar" aria-label="İş ilerlemesi"
+               aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="ilerleme-dolgu" class="ilerleme-dolgu"></div>
+          </div>
+          <span id="ilerleme-yuzde">0%</span>
+        </div>
+        <p id="durum-mesaj" class="durum-mesaj" aria-live="polite"></p>
+
+        <h3>Uyarılar</h3>
+        <ul id="uyari-listesi" class="uyari-listesi"></ul>
+        <p id="uyari-yok" class="bos-mesaj" hidden>Bu iş için uyarı yok.</p>
+
+        <h3>İş tanımı ve özet</h3>
+        <dl id="ozet-liste" class="ozet-liste"></dl>
+      </div>
+    </section>
+
+    <!-- 3 SONUÇ TABLOSU -->
+    <section class="panel" id="panel-sonuc" role="tabpanel" aria-labelledby="sekme-sonuc" hidden>
+      <h2>3 Sonuç tablosu</h2>
+      <p class="bos-mesaj" id="sonuc-bos">Sonuç yok: iş seçili değil veya henüz tamamlanmadı.</p>
+      <div id="sonuc-icerik" hidden>
+        <div class="filtre-cubugu">
+          <div class="alan">
+            <label for="s-ara">Ara (varyant veya konum)</label>
+            <input type="search" id="s-ara" placeholder="örn. A12 veya 45">
+          </div>
+          <div class="alan">
+            <label for="s-maxrank">En iyi N sıra (herhangi bir kol)</label>
+            <input type="number" id="s-maxrank" min="1" step="1" placeholder="boş = hepsi">
+          </div>
+          <div class="alan">
+            <label for="s-sayfa-boyut">Sayfa boyutu</label>
+            <select id="s-sayfa-boyut">
+              <option>25</option><option selected>50</option><option>100</option><option>200</option>
+            </select>
+          </div>
+          <label class="onay"><input type="checkbox" id="s-yalniz-secili"> Yalnız seçilenler</label>
+        </div>
+        <p id="ek-kanit-notu" class="bilgi-kutusu" role="note" hidden>mpnn_llr, zs4_score, zs4_rank: ek kanıt; yapı tabanlı, kararlılık ağırlıklı, aktivitede kanıtlanmadı. Varsayılan sıralama (rank_zs_rank) ve seçilen liste değişmedi.</p>
+        <p id="tablo-bilgi" class="tablo-bilgi" aria-live="polite"></p>
+        <div class="tablo-kap">
+          <table id="varyant-tablosu">
+            <caption class="gizli">Varyant tablosu; sütun başlıklarına basarak sıralayın</caption>
+            <thead id="varyant-baslik"></thead>
+            <tbody id="varyant-govde"></tbody>
+          </table>
+        </div>
+        <div class="sayfalama">
+          <button type="button" id="btn-onceki" class="ikincil">Önceki</button>
+          <span id="sayfa-bilgi"></span>
+          <button type="button" id="btn-sonraki" class="ikincil">Sonraki</button>
+        </div>
+
+        <h3>Seçilen liste</h3>
+        <div class="tablo-kap">
+          <table id="secim-tablosu">
+            <caption class="gizli">Seçilen varyant listesi</caption>
+            <thead id="secim-baslik"></thead>
+            <tbody id="secim-govde"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 MÜHÜR VE RAPOR -->
+    <section class="panel" id="panel-muhur" role="tabpanel" aria-labelledby="sekme-muhur" hidden>
+      <h2>4 Mühür ve rapor</h2>
+      <p class="bos-mesaj" id="muhur-bos">Önce bir iş seçin.</p>
+      <div id="muhur-icerik" hidden>
+        <p>Mühürleme, seçilen listeyi ve dosyalarının sha256 özetlerini <code>SEAL.json</code> olarak kaydeder.
+           Bir iş yalnız bir kez mühürlenir; ölçümler mühürden sonra karşılaştırılmalıdır.</p>
+        <div class="sahte-kutu" id="muhur-sahte" role="note" hidden></div>
+        <div id="muhur-durum" class="kart" aria-live="polite"></div>
+        <button type="button" id="btn-muhur" class="birincil">Listeyi mühürle</button>
+        <div id="muhur-hata" class="hata-kutusu" role="alert" hidden></div>
+
+        <h3>Rapor</h3>
+        <ul id="rapor-baglantilar" class="baglanti-listesi"></ul>
+        <button type="button" id="btn-onizle" class="ikincil">Raporu önizle (HTML)</button>
+        <iframe id="rapor-cerceve" title="Rapor önizleme" hidden></iframe>
+
+        <h3>Dosyalar</h3>
+        <ul id="dosya-baglantilar" class="baglanti-listesi"></ul>
+      </div>
+    </section>
+
+    <!-- 5 ISLAK LAB -->
+    <section class="panel" id="panel-lab" role="tabpanel" aria-labelledby="sekme-lab" hidden>
+      <h2>5 Islak lab</h2>
+
+      <div class="kart">
+        <h3>Ölçüm yükle ve karşılaştır</h3>
+        <p class="ipucu">CSV sütunları: <code>variant, value, replicate, batch, arm, control</code>
+           (control: boş, wt, pos, neg, empty). Her batch içinde WT satırı gerekir.</p>
+        <p class="bos-mesaj" id="lab-is-yok">Karşılaştırma için önce bir iş seçin.</p>
+        <form id="form-olcum" novalidate>
+          <div class="satir">
+            <div class="alan">
+              <label for="o-dosya">Ölçüm dosyası (.csv)</label>
+              <input type="file" id="o-dosya" accept=".csv,text/csv">
+            </div>
+            <div class="alan">
+              <label for="o-esik">Eşik (WT'ye oran)</label>
+              <input type="number" id="o-esik" min="0.01" step="0.1" value="1.5">
+            </div>
+          </div>
+          <label class="onay" id="o-ek-kanit-kap" hidden><input type="checkbox" id="o-ek-kanit"> ZS4 ek kanıtını da betimsel karşılaştırmaya kat (kol: zs4_ek_kanit; ek kanıt, aktivitede kanıtlanmadı)</label>
+          <button type="submit" class="birincil" id="btn-olcum">Yükle ve karşılaştır</button>
+        </form>
+        <div id="olcum-hata" class="hata-kutusu" role="alert" hidden></div>
+        <div id="olcum-bilgi" class="bilgi-kutusu" aria-live="polite" hidden></div>
+      </div>
+
+      <div class="kart" id="karsilastirma-kart">
+        <h3>Karşılaştırma</h3>
+        <div id="karsilastirma-alan"><p class="bos-mesaj">Henüz karşılaştırma yok.</p></div>
+      </div>
+
+      <div class="kart">
+        <h3>Plaka analizi (A340)</h3>
+        <p class="ipucu">CSV/XLSX plaka dosyası; varyant başına WT'ye oran ve %95 aralık hesaplanır. Bir işe bağlı değildir.</p>
+        <form id="form-plaka" novalidate>
+          <div class="satir">
+            <div class="alan">
+              <label for="p-dosya">Plaka dosyası (.csv, .xlsx)</label>
+              <input type="file" id="p-dosya" accept=".csv,.xlsx">
+            </div>
+            <div class="alan">
+              <label for="p-wt">WT etiketi</label>
+              <input type="text" id="p-wt" value="WT">
+            </div>
+            <div class="alan">
+              <label for="p-ev">Boş vektör etiketi (boş bırakılırsa çıkarma yapılmaz)</label>
+              <input type="text" id="p-ev" value="EV">
+            </div>
+          </div>
+          <div class="satir">
+            <div class="alan">
+              <label for="p-pen-bas">Pencere başı (s)</label>
+              <input type="number" id="p-pen-bas" value="60" step="1" min="0">
+            </div>
+            <div class="alan">
+              <label for="p-pen-son">Pencere sonu (s)</label>
+              <input type="number" id="p-pen-son" value="300" step="1" min="0">
+            </div>
+            <div class="alan">
+              <label for="p-yol">Yol uzunluğu (cm)</label>
+              <input type="number" id="p-yol" value="0.55" step="0.01" min="0.01">
+            </div>
+            <div class="alan">
+              <label for="p-r2">En düşük R²</label>
+              <input type="number" id="p-r2" value="0.90" step="0.01" min="0" max="1">
+            </div>
+            <div class="alan">
+              <label for="p-boot">Bootstrap sayısı</label>
+              <input type="number" id="p-boot" value="2000" step="100" min="100" max="20000">
+            </div>
+            <div class="alan">
+              <label for="p-seed">Tohum</label>
+              <input type="number" id="p-seed" value="0" step="1" min="0">
+            </div>
+          </div>
+          <button type="submit" class="birincil" id="btn-plaka">Analiz et</button>
+        </form>
+        <div id="plaka-hata" class="hata-kutusu" role="alert" hidden></div>
+        <div class="tablo-kap">
+          <table id="plaka-tablosu" hidden>
+            <caption class="gizli">Plaka analizi sonucu</caption>
+            <thead id="plaka-baslik"></thead>
+            <tbody id="plaka-govde"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 TASARIM HESAPLAYICI -->
+    <section class="panel" id="panel-tasarim" role="tabpanel" aria-labelledby="sekme-tasarim" hidden>
+      <h2>6 Tasarım hesaplayıcı</h2>
+      <p class="ipucu" id="tasarim-varsayim-notu">p1, p2 ve "iyi varyant" olasılıkları sizin varsayımlarınızdır, veriden öğrenilmemiştir. Boş bıraktığınız alanlar varsayılanla doldurulur ve sonuçta listelenir. Hesap tamdır (kesin Fisher; simülasyon yok).</p>
+      <form id="form-tasarim" novalidate>
+        <div class="satir">
+          <div class="alan"><label for="t-n1">Kol 1 ölçüm sayısı (n1)</label><input type="number" id="t-n1" min="1" max="2000" step="1" placeholder="8"></div>
+          <div class="alan"><label for="t-n2">Kol 2 ölçüm sayısı (n2)</label><input type="number" id="t-n2" min="1" max="2000" step="1" placeholder="6"></div>
+          <div class="alan"><label for="t-p1">Kol 1 iyi varyant olasılığı (p1)</label><input type="number" id="t-p1" min="0" max="1" step="0.01" placeholder="0.30"></div>
+          <div class="alan"><label for="t-p2">Kol 2 iyi varyant olasılığı (p2)</label><input type="number" id="t-p2" min="0" max="1" step="0.01" placeholder="0.15"></div>
+        </div>
+        <div class="satir">
+          <div class="alan"><label for="t-alpha">Anlamlılık düzeyi (alfa)</label><input type="number" id="t-alpha" min="0.001" max="0.5" step="0.005" placeholder="0.05"></div>
+          <div class="alan"><label for="t-yon">Sınama yönü</label>
+            <select id="t-yon"><option value="">(varsayılan: tek yönlü)</option><option value="greater">Tek yönlü (kol 1 &gt; kol 2)</option><option value="two-sided">İki yönlü</option></select></div>
+          <div class="alan"><label for="t-hedef-guc">Hedef güç</label><input type="number" id="t-hedef-guc" min="0.5" max="0.999" step="0.01" placeholder="0.80"></div>
+          <div class="alan"><label for="t-n-max">Kol başına en çok n (arama sınırı)</label><input type="number" id="t-n-max" min="2" max="400" step="1" placeholder="300"></div>
+        </div>
+        <div class="satir">
+          <div class="alan"><label for="t-n-sec">Bir kolda seçilen varyant sayısı</label><input type="number" id="t-n-sec" min="1" step="1" placeholder="8"></div>
+          <div class="alan"><label for="t-p-iyi">Varyant başına iyi olma olasılıkları (virgülle)</label><input type="text" id="t-p-iyi" placeholder="0.1, 0.2, 0.3"></div>
+        </div>
+        <button type="submit" class="birincil" id="btn-tasarim-hesapla">Hesapla</button>
+        <button type="button" class="ikincil" id="btn-tasarim-varsayilan">Varsayılanları yükle</button>
+      </form>
+      <div id="tasarim-hata" class="hata-kutusu" role="alert" hidden></div>
+      <div id="tasarim-sonuc" hidden>
+        <div id="tasarim-kiyaslanamaz" class="engel-kutusu" role="alert" hidden></div>
+        <ul id="tasarim-uyarilar" class="uyari-listesi"></ul>
+        <h3>En az bir iyi varyant olasılığı</h3>
+        <div class="tablo-kap"><table id="tasarim-tablo-en-az-bir"><caption class="gizli">n seçimde en az bir iyi varyant olasılığı</caption><thead id="tasarim-en-az-bir-baslik"></thead><tbody id="tasarim-en-az-bir-govde"></tbody></table></div>
+        <h3>İki kol karşılaştırma gücü (kesin Fisher)</h3>
+        <dl id="tasarim-guc" class="ozet-liste"></dl>
+        <h3>Hedef güç için gereken kol büyüklüğü</h3>
+        <dl id="tasarim-gereken-n" class="ozet-liste"></dl>
+        <p id="tasarim-not" class="ipucu"></p>
+        <h3>Kullanılan girdiler</h3>
+        <dl id="tasarim-girdiler" class="ozet-liste"></dl>
+      </div>
+    </section>
+
+    <!-- 7 İKİNCİ TUR -->
+    <section class="panel" id="panel-tur2" role="tabpanel" aria-labelledby="sekme-tur2" hidden>
+      <h2>7 İkinci tur</h2>
+      <p class="bos-mesaj" id="r2-is-yok">Önce bir iş seçin ve ilk tur ölçümlerini yükleyin (5 Islak lab).</p>
+      <div id="r2-icerik" hidden>
+        <p class="ipucu">Ölçülenler ve güvenlik süzgeci/dışlamalar listeden çıkarılır. Varsayılan "static": hazır skor sırası, konum başına en çok N varyant.</p>
+        <form id="form-tur2" novalidate>
+          <div class="satir">
+            <div class="alan"><label for="r2-strateji">Strateji</label>
+              <select id="r2-strateji"><option value="static">static (hazır skor sırası; varsayılan)</option><option value="hot">hot (konum yayılımı; DENEYSEL)</option><option value="gpucb">gpucb (GP-UCB; DENEYSEL)</option></select></div>
+            <div class="alan"><label for="r2-n">Liste boyutu</label><input type="number" id="r2-n" min="1" max="500" step="1" value="8"></div>
+            <div class="alan"><label for="r2-konum-sinir">Konum başına en çok (boş = varsayılan)</label><input type="number" id="r2-konum-sinir" min="1" step="1"></div>
+          </div>
+          <div class="satir">
+            <div class="alan"><label for="r2-haric-konum">Dışlanacak konumlar</label><input type="text" id="r2-haric-konum" placeholder="virgülle: 550, 551"></div>
+            <div class="alan"><label for="r2-haric-varyant">Dışlanacak varyantlar</label><input type="text" id="r2-haric-varyant" placeholder="virgülle: A12V"></div>
+            <label class="onay"><input type="checkbox" id="r2-dusuk-plddt"> pLDDT &lt; 70 olanları dışla</label>
+          </div>
+          <div id="r2-hot-alan" hidden>
+            <label class="onay"><input type="checkbox" id="r2-deneysel"> Deneysel bayrağı: bu stratejinin kanıt durumunu (hot: benchmark'ta kanıtlanmadı; gpucb: yalnız ProteinGym kararlılık deneylerinde gösterildi, aktivitede gösterilemedi) biliyorum</label>
+            <div id="r2-hot-uyari" class="engel-kutusu" role="alert">Bu strateji (hot / konum yayılımı) DENEYSELDİR ve benchmark'ta kanıtlanmadı: kapalı döngü uyarlaması hazır skoru geçemedi. Varsayılan ve muhafazakâr seçim "static" stratejisidir.</div>
+            <div id="r2-gpucb-uyari" class="engel-kutusu" role="alert">Bu strateji (gpucb / GP-UCB, ESM-2 gömmeleri üzerinde) DENEYSELDİR. ProteinGym'de yalnız KARARLILIK deneylerinde hazır skordan fazla isabet buldu (ΔH₂₆ +2,48, GA +1,56…+3,45); AKTİVİTE deneylerinde gösterilemedi (−0,21, GA −0,81…+0,36); EnzyArena'da (panel çok küçük) hazır skoru neredeyse hiç değiştirmedi; en az bir iyi varyantı bulma olasılığı (S) artmadı. Kazanç yalnız 26 ölçümlük toplam bütçede (2+8+8+8) ve 1000'lik havuzda ölçüldü: 10 ölçümde hazır skordan anlamlı olarak AZ isabet buldu (ΔH₁₀ −0,31, GA −0,54…−0,10), 18 ölçümde fark belirsiz (+0,18, GA −0,14…+0,53). Önceden kayıtlı kural (iki ortamda geçerlilik) sağlanmadı. Varsayılan ve muhafazakâr seçim "static" (hazır skor sırası) stratejisidir.</div>
+            <p id="r2-gpucb-not" class="ipucu">gpucb en az 2 ölçülmüş varyant (kontrol dışı) ve ESM-2 gömme dosyası gerektirir; etiket olarak HAM ölçüm değeri kullanılır (yüksek = iyi). Gömme dosyası yoksa 409 GOMME_YOK ve üretim yönergesi döner (tools/make_embeddings.py).</p>
+          </div>
+          <button type="submit" class="birincil" id="btn-tur2">İkinci tur listesini üret</button>
+        </form>
+        <div id="r2-hata" class="hata-kutusu" role="alert" hidden></div>
+        <div id="r2-sonuc" hidden>
+          <ul id="r2-uyarilar" class="uyari-listesi"></ul>
+          <dl id="r2-ozet" class="ozet-liste"></dl>
+          <div class="tablo-kap"><table id="r2-tablo"><caption class="gizli">İkinci tur listesi</caption><thead id="r2-baslik"></thead><tbody id="r2-govde"></tbody></table></div>
+          <ul id="r2-indir" class="baglanti-listesi"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="alt-bilgi">
+    <p>Karar destek yazılımıdır. Doğrulama MCR-C vaka çalışması ve benchmark ile sınırlıdır; sonuçlar ilk tur ıslak lab ölçümüyle sınanmalıdır.</p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

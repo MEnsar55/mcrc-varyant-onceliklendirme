@@ -1,0 +1,6 @@
+dosya: D:\ISEF2\mcrc_scale\protocol_amendments_v7_5_addendum.md
+sha256: e4184b39fd7ef9723a646012b32af6d1d18e2a1fe3b13d17b8afff560e2daaed
+sistem_saati_date: 2026-11-30 12:07:32 +0300
+sistem_saati_iso: 2026-11-30T12:07:32+03:00
+protokol_v7_5_sha256: 3c273c964de69c95999eed4c2c51657a6ad4e2029fb79bf83f0f5e2cbfd7a150
+not: Bu dosya, skor hesaplama/degerlendirme betigi CALISTIRILMADAN once yazildi (yalniz veri indirme, etiket sayimi, mutant-dizi tutarlilik ve AF yapi-dizi kontrolu yapilmisti).

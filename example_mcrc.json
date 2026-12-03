@@ -1,0 +1,55 @@
+{
+ "name": "ÖRNEK: MCR-C (A9WIU3) — ekip kararları bekleyen alanlar işaretli",
+ "uniprot": "A9WIU3",
+ "region": [
+  550,
+  1219
+ ],
+ "structure": {
+  "source": "alphafold",
+  "path": null
+ },
+ "site": {
+  "active": [
+   579,
+   719,
+   731,
+   734,
+   737,
+   741,
+   773,
+   779
+  ],
+  "binding": []
+ },
+ "target": "activity",
+ "k": 2,
+ "arms": {
+  "zs_rank": 8,
+  "activity": 0,
+  "stab": 8,
+  "random": 6
+ },
+ "exclude_positions": [],
+ "exclude_variants": [],
+ "safety_filter_angstrom": 5.0,
+ "controls": {
+  "pos": [
+   "N940V",
+   "K1106R",
+   "S1114R"
+  ],
+  "neg": [
+   "R773A"
+  ]
+ },
+ "seed": 0,
+ "_kaynak_site": "katalitik kalıntılar: bağımsız doğrulanmış yapısal tanım (mcrc_scale/data/mcrc/struct/mcrc_site_definition_verified.json; G579, S719, Y731, R734, Y737, K741, R773, E779); UniProt A9WIU3 aktif bölge açıklaması içermez",
+ "_karar_bekleyen": [
+  "kol sayıları",
+  "güvenlik süzgeci (Å)",
+  "550–560 sınır bölgesi dışlansın mı",
+  "pozitif/negatif kontrol listesi",
+  "WT'den iyi marjı (≥ 1,5×)"
+ ]
+}

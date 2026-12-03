@@ -1,0 +1,35 @@
+{
+ "accession": "A9WIU3",
+ "full_length": 1219,
+ "region": [
+  550,
+  1219
+ ],
+ "domain_length": 670,
+ "structure_source": "AlphaFold DB (tam boy)",
+ "n_variants": 12730,
+ "n_site_residues": 31,
+ "user_site_given": true,
+ "uniprot_record_found": true,
+ "mean_plddt": 90.81585074626865,
+ "mpnn": {
+  "requested": true,
+  "status": "ok",
+  "message": "ek kanıt; yapı tabanlı, kararlılık ağırlıklı, aktivitede kanıtlanmadı",
+  "weights": "v_48_020"
+ },
+ "models": {
+  "stab": {
+   "featset": "F4",
+   "n_train_panels": 56,
+   "families": [
+    "et",
+    "hgb",
+    "et"
+   ],
+   "seeds": 3,
+   "trained": "2026-11-29T22:13:43"
+  },
+  "activity": null
+ }
+}

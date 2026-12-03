@@ -1,0 +1,22 @@
+{
+ "n_variants": 12730,
+ "seconds": 37.4,
+ "structure": "D:\\ISEF2\\mcrc_scale\\data\\af\\A9WIU3.pdb",
+ "weights": "v_48_020",
+ "vs_audit11_mpnn_cond_n0.0": {
+  "max_abs_diff": 2.3837280238581116e-07,
+  "mean_abs_diff": 4.6704782080480065e-08,
+  "spearman": 1.0
+ },
+ "vs_liste_zs4_tum_mpnn_llr": {
+  "n": 12730,
+  "max_abs_diff": 2.3837280238581116e-07,
+  "mean_abs_diff": 4.6704782080480065e-08,
+  "spearman": 1.0
+ },
+ "zs4_vs_liste_zs4_tum": {
+  "skor_zs4_identical": true,
+  "sira_zs4_identical": true,
+  "spearman_rank": 0.9999999999999999
+ }
+}

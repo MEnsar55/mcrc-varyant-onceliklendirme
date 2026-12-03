@@ -1,0 +1,6 @@
+# Defterler için (01: yalnız bunlar + numpy/pandas/scipy yeter; 02: ayrıca requirements.txt gerekir)
+matplotlib
+nbformat
+nbconvert
+ipykernel
+jupyter

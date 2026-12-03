@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+jobs/
+cache/
+work/
+tests/_work/
+*.log
+.ipynb_checkpoints/
+my_job.json

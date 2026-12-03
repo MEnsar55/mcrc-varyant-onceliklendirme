@@ -1,0 +1,1687 @@
+{
+ "n_panels": 166,
+ "rounds": [
+  2,
+  8,
+  8,
+  8
+ ],
+ "panels": {
+  "PG_A0A1I9GEU1_NEIME_Kennouche_2019": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_A0A247D711_LISMN_Stadelmann_2021": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_A4_HUMAN_Seuma_2022": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_A4GRB6_PSEAI_Chen_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_AACC1_PSEAI_Dandage_2018": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_ACE2_HUMAN_Chan_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_ADRB2_HUMAN_Jones_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_AICDA_HUMAN_Gajula_2014_3cycles": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_AMFR_HUMAN_Tsuboyama_2023_4G3O": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_AMIE_PSEAE_Wrenbeck_2017": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_ARGR_ECOLI_Tsuboyama_2023_1AOY": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_B2L11_HUMAN_Dutta_2010_binding-Mcl-1": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_BBC1_YEAST_Tsuboyama_2023_1TG0": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_BCHB_CHLTE_Tsuboyama_2023_2KRU": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_BLAT_ECOLX_Deng_2012": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_BLAT_ECOLX_Firnberg_2014": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_BLAT_ECOLX_Jacquier_2013": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_BLAT_ECOLX_Stiffler_2015": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CALM1_HUMAN_Weile_2017": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CAPSD_AAV2S_Sinai_2021": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CASP3_HUMAN_Roychowdhury_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CASP7_HUMAN_Roychowdhury_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CATR_CHLRE_Tsuboyama_2023_2AMI": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CBPA2_HUMAN_Tsuboyama_2023_1O6X": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CBS_HUMAN_Sun_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CBX4_HUMAN_Tsuboyama_2023_2K28": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CCDB_ECOLI_Adkar_2012": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CCDB_ECOLI_Tripathi_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CD19_HUMAN_Klesmith_2019_FMC_singles": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CP2C9_HUMAN_Amorosi_2021_abundance": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CP2C9_HUMAN_Amorosi_2021_activity": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CSN4_MOUSE_Tsuboyama_2023_1UFM": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_CUE1_YEAST_Tsuboyama_2023_2MYX": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_D7PM05_CLYGR_Somermeyer_2022": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_DLG4_HUMAN_Faure_2021": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_DLG4_RAT_McLaughlin_2012": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_DN7A_SACS2_Tsuboyama_2023_1JIC": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_DNJA1_HUMAN_Tsuboyama_2023_2LO1": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_DOCK1_MOUSE_Tsuboyama_2023_2M0Y": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_DYR_ECOLI_Nguyen_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_DYR_ECOLI_Thompson_2019": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_ENVZ_ECOLI_Ghose_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_EPHB2_HUMAN_Tsuboyama_2023_1F0M": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_ESTA_BACSU_Nutschel_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_F7YBW8_MESOW_Ding_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_FECA_ECOLI_Tsuboyama_2023_2D1U": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_FKBP3_HUMAN_Tsuboyama_2023_2KFV": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_GAL4_YEAST_Kitzman_2015": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_GDIA_HUMAN_Silverstein_2021": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_GFP_AEQVI_Sarkisyan_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_GLPA_HUMAN_Elazar_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_GRB2_HUMAN_Faure_2021": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_HEM3_HUMAN_Loggerenberg_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_HIS7_YEAST_Pokusaeva_2019": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_HMDH_HUMAN_Jiang_2019": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_HSP82_YEAST_Cote-Hammarlof_2020_growth-H2O2": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_HSP82_YEAST_Flynn_2019": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_HSP82_YEAST_Mishra_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_HXK4_HUMAN_Gersing_2022_activity": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_HXK4_HUMAN_Gersing_2023_abundance": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_IF1_ECOLI_Kelsic_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_ILF3_HUMAN_Tsuboyama_2023_2L33": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_ISDH_STAAW_Tsuboyama_2023_2LHR": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_KCNE1_HUMAN_Muhammad_2023_expression": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_KCNE1_HUMAN_Muhammad_2023_function": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_KCNJ2_MOUSE_Coyote-Maestas_2022_function": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_KCNJ2_MOUSE_Coyote-Maestas_2022_surface": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_KKA2_KLEPN_Melnikov_2014": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_LGK_LIPST_Klesmith_2015": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_LYAM1_HUMAN_Elazar_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_MAFG_MOUSE_Tsuboyama_2023_1K1V": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_MBD11_ARATH_Tsuboyama_2023_6ACV": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_MET_HUMAN_Estevam_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_MK01_HUMAN_Brenan_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_MLAC_ECOLI_MacRae_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_MSH2_HUMAN_Jia_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_MTH3_HAEAE_RockahShmuel_2015": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_MTHR_HUMAN_Weile_2021": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_MYO3_YEAST_Tsuboyama_2023_2BTT": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_NCAP_I34A1_Doud_2015": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_NKX31_HUMAN_Tsuboyama_2023_2L9R": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_NUD15_HUMAN_Suiter_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_NUSA_ECOLI_Tsuboyama_2023_1WCL": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_NUSG_MYCTU_Tsuboyama_2023_2MI6": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_ODP2_GEOSE_Tsuboyama_2023_1W4G": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_OPSD_HUMAN_Wan_2019": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_OTC_HUMAN_Lo_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_OTU7A_HUMAN_Tsuboyama_2023_2L2D": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_OXDA_RHOTO_Vanella_2023_activity": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_OXDA_RHOTO_Vanella_2023_expression": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_P53_HUMAN_Giacomelli_2018_Null_Etoposide": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_P53_HUMAN_Giacomelli_2018_Null_Nutlin": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_P53_HUMAN_Giacomelli_2018_WT_Nutlin": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_P53_HUMAN_Kotler_2018": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_P84126_THETH_Chan_2017": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PA_I34A1_Wu_2015": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PABP_YEAST_Melamed_2013": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PAI1_HUMAN_Huttinger_2021": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PHOT_CHLRE_Chen_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PIN1_HUMAN_Tsuboyama_2023_1I6C": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PITX2_HUMAN_Tsuboyama_2023_2L7M": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PKN1_HUMAN_Tsuboyama_2023_1URF": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PPARG_HUMAN_Majithia_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PPM1D_HUMAN_Miller_2022": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PR40A_HUMAN_Tsuboyama_2023_1UZC": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PRKN_HUMAN_Clausen_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PSAE_PICP2_Tsuboyama_2023_1PSE": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PTEN_HUMAN_Matreyek_2021": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_PTEN_HUMAN_Mighell_2018": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_Q53Z42_HUMAN_McShan_2019_binding-TAPBPR": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_Q53Z42_HUMAN_McShan_2019_expression": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_Q837P4_ENTFA_Meier_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_Q837P5_ENTFA_Meier_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_Q8WTC7_9CNID_Somermeyer_2022": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RAD_ANTMA_Tsuboyama_2023_2CJJ": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RAF1_HUMAN_Zinkus-Boltz_2019": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RASH_HUMAN_Bandaru_2017": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RBP1_HUMAN_Tsuboyama_2023_2KWH": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RCD1_ARATH_Tsuboyama_2023_5OAO": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RD23A_HUMAN_Tsuboyama_2023_1IFY": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RFAH_ECOLI_Tsuboyama_2023_2LCL": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RL20_AQUAE_Tsuboyama_2023_1GYZ": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RL40A_YEAST_Mavor_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RL40A_YEAST_Roscoe_2013": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RL40A_YEAST_Roscoe_2014": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RNC_ECOLI_Weeks_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_RS15_GEOSE_Tsuboyama_2023_1A32": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_S22A1_HUMAN_Yee_2023_abundance": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_S22A1_HUMAN_Yee_2023_activity": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SAV1_MOUSE_Tsuboyama_2023_2YSB": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SBI_STAAM_Tsuboyama_2023_2JVG": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SC6A4_HUMAN_Young_2021": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SCIN_STAAR_Tsuboyama_2023_2QFF": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SDA_BACSU_Tsuboyama_2023_1PV0": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SERC_HUMAN_Xie_2023": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SHOC2_HUMAN_Kwon_2022": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SOX30_HUMAN_Tsuboyama_2023_7JJK": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SPG1_STRSG_Olson_2014": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SPG1_STRSG_Wu_2016": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SPTN1_CHICK_Tsuboyama_2023_1TUD": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SQSTM_MOUSE_Tsuboyama_2023_2RRU": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SR43C_ARATH_Tsuboyama_2023_2N88": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SRBS1_HUMAN_Tsuboyama_2023_2O2W": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SRC_HUMAN_Ahler_2019": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SRC_HUMAN_Chakraborty_2023_binding-DAS_25uM": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SRC_HUMAN_Nguyen_2022": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SUMO1_HUMAN_Weile_2017": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_SYUA_HUMAN_Newberry_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_TADBP_HUMAN_Bolognesi_2019": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_TCRG1_MOUSE_Tsuboyama_2023_1E0L": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_THO1_YEAST_Tsuboyama_2023_2WQG": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_TNKS2_HUMAN_Tsuboyama_2023_5JRT": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_TPK1_HUMAN_Weile_2017": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_TPMT_HUMAN_Matreyek_2018": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_TPOR_HUMAN_Bridgford_2020": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_TRPC_SACS2_Chan_2017": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_TRPC_THEMA_Chan_2017": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_UBC9_HUMAN_Weile_2017": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_UBE4B_HUMAN_Tsuboyama_2023_3L1X": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_VG08_BPP22_Tsuboyama_2023_2GP8": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_VILI_CHICK_Tsuboyama_2023_1YU5": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_VKOR1_HUMAN_Chiasson_2020_abundance": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_VKOR1_HUMAN_Chiasson_2020_activity": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_YAIA_ECOLI_Tsuboyama_2023_2KVT": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_YAP1_HUMAN_Araya_2012": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  },
+  "PG_YNZC_BACSU_Tsuboyama_2023_2JVD": {
+   "A_exact": true,
+   "A_set": true,
+   "SH_match_s6_rows": true,
+   "z0_pool_bitwise_equal": true,
+   "B_exact": true,
+   "B_set": true,
+   "C_garbage_selection_changed": false,
+   "C_sensitivity_changed": true
+  }
+ },
+ "tolerance_note": "seçimler tam indeks dizisi eşitliği ile karşılaştırılır",
+ "aggregate": {
+  "A_exact": 166,
+  "A_set": 166,
+  "B_exact": 166,
+  "B_set": 166,
+  "B_n": 166,
+  "C_garbage_same": 166,
+  "C_n": 166,
+  "C_sensitivity_changed": 166,
+  "SH_match": 166,
+  "SH_n": 166,
+  "z0_pool_equal": 166
+ },
+ "seconds": 73,
+ "differences": {}
+}
