@@ -1,0 +1,463 @@
+{
+ "mckcat_name_rows": 0,
+ "mckcat_name_unique_uniprot": [],
+ "mckcat_name_EnzymeTypes": {},
+ "proteingym_amie_rows": [
+  {
+   "DMS_id": "AMIE_PSEAE_Wrenbeck_2017",
+   "UniProt_ID": "AMIE_PSEAE",
+   "source_organism": "Pseudomonas aeruginosa",
+   "seq_len": 346,
+   "DMS_number_single_mutants": 6227,
+   "first_author": "Wrenbeck",
+   "year": 2017,
+   "molecule_name": "Aliphatic amidase",
+   "selection_assay": "Enzyme function",
+   "pdb_file": "AMIE_PSEAE.pdb",
+   "raw_mut_offset": NaN
+  }
+ ],
+ "proteingym_amie_seq_identity_to_P11436": [
+  {
+   "DMS_id": "AMIE_PSEAE_Wrenbeck_2017",
+   "exact_seq_equal": true,
+   "seq_len": 346
+  }
+ ],
+ "enzyextract_columns": [
+  "pmid",
+  "enzyme",
+  "enzyme_full",
+  "substrate",
+  "substrate_full",
+  "mutant",
+  "organism",
+  "kcat",
+  "km",
+  "kcat_km",
+  "temperature",
+  "pH",
+  "solution",
+  "cofactors",
+  "other",
+  "descriptor",
+  "canonical",
+  "clean_mutant",
+  "cid",
+  "brenda_id",
+  "smiles",
+  "cid_full",
+  "brenda_id_full",
+  "enzyme_ecs",
+  "enzyme_ecs_full",
+  "kcat_value",
+  "km_value",
+  "sequence",
+  "sequence_source",
+  "uniprot",
+  "ncbi",
+  "pdb",
+  "max_enzyme_similarity",
+  "max_organism_similarity",
+  "total_similarity",
+  "meta.doctype",
+  "flag.repetitive",
+  "flag.hallucination",
+  "flag.scientific"
+ ],
+ "enzyextract_name_hits": {
+  "enzyme": {
+   "rows": 298,
+   "examples": {
+    "amidase": 65,
+    "pyrazinamidase": 63,
+    "recombinant amidase": 30,
+    "penicillin amidase": 27,
+    "Nitrilase": 20
+   }
+  },
+  "enzyme_full": {
+   "rows": 290,
+   "examples": {
+    "nicotinamidase": 46,
+    "Mycothiol S-conjugate amidase": 34,
+    "N-Carbamoyl-β-alanine amidohydrolase": 22,
+    "protein NH2-terminal asparagine deamidase": 12,
+    "Brassica rapa nitrilase": 11
+   }
+  },
+  "substrate": {
+   "rows": 65,
+   "examples": {
+    "Propionamide": 11,
+    "Isobutyramide": 7,
+    "Acetamide": 7,
+    "acetamide": 5,
+    "phenylacetamide": 5
+   }
+  },
+  "substrate_full": {
+   "rows": 19,
+   "examples": {
+    "2-oxo-N,2-diphenyl-acetamide": 6,
+    "N-(3-carboxy-4-nitrophenyl)phenylacetamide": 3,
+    "N-methylacetamide": 2,
+    "N-methylpropionamide": 2,
+    "isobutyramide": 2
+   }
+  },
+  "organism": {
+   "rows": 3,
+   "examples": {
+    "Ramie (Boehmeria nivea)": 3
+   }
+  },
+  "cofactors": {
+   "rows": 4,
+   "examples": {
+    "(with iodoacetamide)": 2,
+    "with isobutyramide": 2
+   }
+  },
+  "descriptor": {
+   "rows": 234,
+   "examples": {
+    "Sulfolobus solfataricus amidase; 70°C; pH 5.0": 30,
+    "amidase; pH 7": 25,
+    "penicillin amidase; pH 7.5; 25°C": 12,
+    "amidase; pH 8": 12,
+    "Nitrilase (NitPf5)": 11
+   }
+  }
+ },
+ "accession_P11436": {
+  "P11436": [
+   "EnzyExtractDB",
+   "MCKcat"
+  ]
+ },
+ "n_unique_seqs": 22589,
+ "exact_sequence_match_full346": [
+  "EnzyExtractDB",
+  "MCKcat",
+  "ProteinGym"
+ ],
+ "exact_sequence_match_1_341": [
+  "EnzyArena"
+ ],
+ "substring_hits": [
+  "EnzyArena",
+  "EnzyExtractDB",
+  "MCKcat",
+  "ProteinGym"
+ ],
+ "alignment_rule": "local SW, BLOSUM62, 11/1; hit if (identity>=0.30 and coverage_of_AmiE>=0.50) or E<=1e-5 (same cluster rule as KRITERLER_2026-12-08)",
+ "alignment_n_scanned": 22589,
+ "alignment_hits_n": 31,
+ "alignment_hits_top": [
+  {
+   "sources": [
+    "EnzyExtractDB",
+    "MCKcat",
+    "ProteinGym"
+   ],
+   "len": 346,
+   "score": 1851.0,
+   "identity": 1.0,
+   "aln_len": 346,
+   "query_cov": 1.0,
+   "E": 1.135586161622415e-211
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 346,
+   "score": 1845.0,
+   "identity": 0.997,
+   "aln_len": 346,
+   "query_cov": 1.0,
+   "E": 5.63585552606215e-211
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 346,
+   "score": 1842.0,
+   "identity": 0.997,
+   "aln_len": 346,
+   "query_cov": 1.0,
+   "E": 1.2555376240966317e-210
+  },
+  {
+   "sources": [
+    "EnzyArena"
+   ],
+   "len": 341,
+   "score": 1828.0,
+   "identity": 1.0,
+   "aln_len": 341,
+   "query_cov": 0.986,
+   "E": 5.198772166186064e-209
+  },
+  {
+   "sources": [
+    "EnzyExtractDB"
+   ],
+   "len": 345,
+   "score": 1548.0,
+   "identity": 0.821,
+   "aln_len": 340,
+   "query_cov": 0.983,
+   "E": 1.5446175615997734e-176
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 267,
+   "score": 183.0,
+   "identity": 0.278,
+   "aln_len": 237,
+   "query_cov": 0.685,
+   "E": 2.2819626750759464e-18
+  },
+  {
+   "sources": [
+    "EnzyExtractDB"
+   ],
+   "len": 304,
+   "score": 170.0,
+   "identity": 0.342,
+   "aln_len": 219,
+   "query_cov": 0.633,
+   "E": 8.358089272769254e-17
+  },
+  {
+   "sources": [
+    "EnzyExtractDB"
+   ],
+   "len": 294,
+   "score": 155.0,
+   "identity": 0.283,
+   "aln_len": 244,
+   "query_cov": 0.705,
+   "E": 4.435373040290144e-15
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 276,
+   "score": 153.0,
+   "identity": 0.304,
+   "aln_len": 207,
+   "query_cov": 0.598,
+   "E": 7.102400485165663e-15
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 261,
+   "score": 143.0,
+   "identity": 0.271,
+   "aln_len": 218,
+   "query_cov": 0.63,
+   "E": 9.698461571156886e-14
+  },
+  {
+   "sources": [
+    "EnzyExtractDB"
+   ],
+   "len": 291,
+   "score": 140.0,
+   "identity": 0.276,
+   "aln_len": 232,
+   "query_cov": 0.671,
+   "E": 2.408935717273844e-13
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 307,
+   "score": 117.0,
+   "identity": 0.285,
+   "aln_len": 242,
+   "query_cov": 0.699,
+   "E": 1.1805190802972325e-10
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 393,
+   "score": 105.0,
+   "identity": 0.266,
+   "aln_len": 248,
+   "query_cov": 0.717,
+   "E": 3.7222600033445893e-09
+  },
+  {
+   "sources": [
+    "EnzyExtractDB"
+   ],
+   "len": 313,
+   "score": 103.0,
+   "identity": 0.257,
+   "aln_len": 230,
+   "query_cov": 0.665,
+   "E": 5.056753063457916e-09
+  },
+  {
+   "sources": [
+    "EnzyExtractDB",
+    "MCKcat"
+   ],
+   "len": 384,
+   "score": 96.0,
+   "identity": 0.263,
+   "aln_len": 205,
+   "query_cov": 0.592,
+   "E": 4.021193943155937e-08
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 338,
+   "score": 96.0,
+   "identity": 0.366,
+   "aln_len": 82,
+   "query_cov": 0.237,
+   "E": 3.539488418715382e-08
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 356,
+   "score": 95.0,
+   "identity": 0.259,
+   "aln_len": 232,
+   "query_cov": 0.671,
+   "E": 4.868895124737858e-08
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 346,
+   "score": 94.0,
+   "identity": 0.366,
+   "aln_len": 82,
+   "query_cov": 0.237,
+   "E": 6.180351097752851e-08
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 346,
+   "score": 94.0,
+   "identity": 0.366,
+   "aln_len": 82,
+   "query_cov": 0.237,
+   "E": 6.180351097752851e-08
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 346,
+   "score": 94.0,
+   "identity": 0.366,
+   "aln_len": 82,
+   "query_cov": 0.237,
+   "E": 6.180351097752851e-08
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 346,
+   "score": 94.0,
+   "identity": 0.366,
+   "aln_len": 82,
+   "query_cov": 0.237,
+   "E": 6.180351097752851e-08
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 362,
+   "score": 94.0,
+   "identity": 0.263,
+   "aln_len": 232,
+   "query_cov": 0.671,
+   "E": 6.466147680307896e-08
+  },
+  {
+   "sources": [
+    "EnzyExtractDB"
+   ],
+   "len": 541,
+   "score": 91.0,
+   "identity": 0.256,
+   "aln_len": 215,
+   "query_cov": 0.621,
+   "E": 2.1528025234149043e-07
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 307,
+   "score": 89.0,
+   "identity": 0.33,
+   "aln_len": 103,
+   "query_cov": 0.298,
+   "E": 2.08381210968352e-07
+  },
+  {
+   "sources": [
+    "MCKcat"
+   ],
+   "len": 309,
+   "score": 89.0,
+   "identity": 0.263,
+   "aln_len": 179,
+   "query_cov": 0.517,
+   "E": 2.0973874328736407e-07
+  }
+ ],
+ "best_overall": [
+  1851.0,
+  1.0,
+  1.0,
+  1.135586161622415e-211
+ ],
+ "name_hits": [
+  [
+   "EnzyArena_brenda",
+   "Recommended Name",
+   "endoglycosylceramidase",
+   "Prescottella equi"
+  ],
+  [
+   "EnzyArena_brenda",
+   "Recommended Name",
+   "mycothiol S-conjugate amidase",
+   "Corynebacterium glutamicum"
+  ],
+  [
+   "EnzyArena_brenda",
+   "Recommended Name",
+   "nicotinamidase",
+   "Saccharomyces cerevisiae"
+  ]
+ ]
+}
