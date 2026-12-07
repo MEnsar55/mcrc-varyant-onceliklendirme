@@ -1,0 +1,3 @@
+# Kilit dosyalarının baytları değişmemeli: satır sonu dönüşümü yapılmaz
+validation/locks/* -text
+protocols/locks/* -text
