@@ -1,0 +1,13 @@
+{
+ "verdict": "KAPALI",
+ "Neff80_over_L": 11.34787130411512,
+ "rho": 0.8073068549382303,
+ "pool_primary": 193,
+ "kill": {
+  "K0a": false,
+  "K0b": true,
+  "K0c_after_fix": false,
+  "K0d_relax_rule": false
+ },
+ "note": "KRITERLER_B Asama 0; etiketsiz"
+}

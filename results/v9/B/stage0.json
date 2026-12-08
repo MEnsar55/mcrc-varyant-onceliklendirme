@@ -1,0 +1,99 @@
+{
+ "msa": "D:/ISEF2/Plan/Plan_v9/msa/A9WIU3_550-1219.a3m",
+ "N_seq": 9932,
+ "L": 670,
+ "Neff80": 7603.073773757131,
+ "Neff80_over_L": 11.34787130411512,
+ "query_equals_fasta": true,
+ "weights": {
+  "min": 0.005208333333333333,
+  "median": 1.0,
+  "max": 1.0,
+  "neighbors_median": 1.0,
+  "neighbors_max": 192
+ },
+ "coverage_of_query": {
+  "median": 0.2701492537313433,
+  "p10": 0.14776119402985075,
+  "frac_lt_0p5": 0.9832863471606927,
+  "frac_lt_0p1": 0.04732178815948449
+ },
+ "identity_to_query": {
+  "median": 0.3251231527093596,
+  "p10": 0.2987012987012987,
+  "p90": 0.3662708811005568
+ },
+ "gap_cols_weighted_gt_0.5": 486,
+ "gap_cols_unweighted_gt_0.5": 489,
+ "gap_cols_decision_differs": 3,
+ "neff_over_L_bin": "1-100",
+ "n_variants": 12730,
+ "wt_letter_mismatch_offset550": 0,
+ "positions_range": [
+  550,
+  1219
+ ],
+ "wt_match_by_offset_diagnostic": {
+  "549": 931,
+  "550": 12730,
+  "551": 931
+ },
+ "zs_rank_reproduced_exact": true,
+ "zs_rank_max_abs_diff": 0.0,
+ "rho_LOR_zs_rank": 0.8073068549382303,
+ "rho_n_defined": 3496,
+ "n_LOR_undefined": 9234,
+ "offset_used_for_primary": 550,
+ "K0c": {
+  "triggered": false
+ },
+ "sensitivity": {
+  "lam=0.001": {
+   "rho": 0.8488249027732513,
+   "n": 3496
+  },
+  "lam=0.01": {
+   "rho": 0.8073068549382303,
+   "n": 3496
+  },
+  "lam=0.05": {
+   "rho": 0.7558127284561299,
+   "n": 3496
+  },
+  "rho_all12730_undefined_at_bottom": -0.27702403836419925,
+  "gap_unweighted": {
+   "rho": 0.8077466851925802,
+   "n": 3439
+  }
+ },
+ "defined_columns": {
+  "n": 184,
+  "first_pos": 570,
+  "last_pos": 773,
+  "n_runs": 3
+ },
+ "frac_LOR_gt0_among_defined": 0.10926773455377574,
+ "gate": {
+  "n_votes_ge2": 2208,
+  "n_votes_ge2_and_LOR_gt0": 237,
+  "pool_primary": 193,
+  "pool_secondary_integrator_veto": 184,
+  "integrator_veto_size": 1907,
+  "excluded_flag": 1501,
+  "threshold_3k": 78,
+  "vote_dist": {
+   "0": 9045,
+   "1": 1477,
+   "2": 1327,
+   "3": 881
+  }
+ },
+ "K0d_triggered": false,
+ "kill": {
+  "K0a": false,
+  "K0b": true,
+  "K0c_after_fix": false,
+  "K0d_relax_rule": false
+ },
+ "verdict": "KAPALI"
+}
