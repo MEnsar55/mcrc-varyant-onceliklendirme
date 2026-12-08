@@ -1,3 +1,13 @@
-# Kilit dosyalarının baytları değişmemeli: satır sonu dönüşümü yapılmaz
-validation/locks/* -text
-protocols/locks/* -text
+# Kilit dosyalarının baytları asla değişmemeli: satır sonu dönüşümü yapılmaz (SHA-256 özeti bayt düzeyindedir).
+KRITERLER_*.md -text
+*.sha256 -text
+validation/locks/** -text
+protocols/locks/** -text
+# Betikler ve kancalar LF kalır
+*.sh text eol=lf
+.githooks/* text eol=lf
+# İkili dosyalar
+*.pdf binary
+*.png binary
+*.joblib binary
+*.pt binary
