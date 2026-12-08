@@ -1,0 +1,2919 @@
+{
+ "criteria_sha256": "7e095771d9b4331e86094e69efe7bd5fa6abd83de025204d6ce843ecfceaf938",
+ "seed": 1536097873,
+ "seed_string": "ISEF2|Dis_Dogrulama|P2_cluster_bootstrap|2026-12-08",
+ "checks": {
+  "GOase_zs_rank_recomputed_maxabsdiff": 0.0,
+  "B_zs_rank_recomputed_maxabsdiff": 0.0,
+  "GOase_n": 6685,
+  "GOase_unique_variants": 6685,
+  "B_rows": 127,
+  "criteria_sha256_ok": true,
+  "seed_string": "ISEF2|Dis_Dogrulama|P2_cluster_bootstrap|2026-12-08",
+  "seed_crc32": 1536097873,
+  "GOase_K_ge_1.0": 264,
+  "GOase_K_ge_1.5": 4,
+  "GOase_K_ge_2.0": 1,
+  "GOase_good15_matches_ratio": true,
+  "B_good15_matches_ratio": true
+ },
+ "tie_rule": "k. siradaki beraberlik grubunda secim rastgele kabul edilir; bulunan = beklenen deger, p ve S_k beraberlik dagilimi uzerinden tam ortalama",
+ "P1": {
+  "1.5": {
+   "thr": 1.5,
+   "n": 6685,
+   "K": 4,
+   "k26": 26,
+   "k_top1pct": 67,
+   "methods": {
+    "zs_rank": {
+     "top26": {
+      "n": 6685,
+      "K": 4,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.01555721765145849,
+      "EF": 0.0,
+      "excess": -0.01555721765145849,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 4,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.04008975317875842,
+      "EF": 0.0,
+      "excess": -0.04008975317875842,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "auroc": 0.8661128573566831,
+     "spearman": 0.6368392260525055,
+     "S_k8": 0.0
+    },
+    "blosum62": {
+     "top26": {
+      "n": 6685,
+      "K": 4,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": true,
+      "expected": 0.01555721765145849,
+      "EF": 0.0,
+      "excess": -0.01555721765145849,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 4,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": true,
+      "expected": 0.04008975317875842,
+      "EF": 0.0,
+      "excess": -0.04008975317875842,
+      "p": 0.9999999999999998,
+      "S_k": 2.220446049250313e-16
+     },
+     "auroc": 0.35980766352342464,
+     "spearman": 0.24950839728448823,
+     "S_k8": 0.0
+    },
+    "sap_llr": {
+     "top26": {
+      "n": 6685,
+      "K": 4,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.01555721765145849,
+      "EF": 0.0,
+      "excess": -0.01555721765145849,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 4,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.04008975317875842,
+      "EF": 0.0,
+      "excess": -0.04008975317875842,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "auroc": 0.8167190540338273,
+     "spearman": 0.60399891560038,
+     "S_k8": 0.0
+    },
+    "esm2_llr": {
+     "top26": {
+      "n": 6685,
+      "K": 4,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.01555721765145849,
+      "EF": 0.0,
+      "excess": -0.01555721765145849,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 4,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.04008975317875842,
+      "EF": 0.0,
+      "excess": -0.04008975317875842,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "auroc": 0.8602941176470589,
+     "spearman": 0.6503966289306806,
+     "S_k8": 0.0
+    },
+    "esm1v_llr": {
+     "top26": {
+      "n": 6685,
+      "K": 4,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.01555721765145849,
+      "EF": 0.0,
+      "excess": -0.01555721765145849,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 4,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.04008975317875842,
+      "EF": 0.0,
+      "excess": -0.04008975317875842,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "auroc": 0.855934740308337,
+     "spearman": 0.543296967597741,
+     "S_k8": 0.0
+    },
+    "random": {
+     "top26": {
+      "hits": 0.01555721765145849,
+      "expected": 0.01555721765145849,
+      "EF": 1.0,
+      "p": 1.0,
+      "excess": 0.0
+     },
+     "top1pct": {
+      "hits": 0.04008975317875842,
+      "expected": 0.04008975317875842,
+      "EF": 1.0,
+      "p": 1.0,
+      "excess": 0.0
+     },
+     "auroc": 0.5,
+     "S_k8": 0.004779320984654389
+    }
+   }
+  },
+  "1.0": {
+   "thr": 1.0,
+   "n": 6685,
+   "K": 264,
+   "k26": 26,
+   "k_top1pct": 67,
+   "methods": {
+    "zs_rank": {
+     "top26": {
+      "n": 6685,
+      "K": 264,
+      "k": 26,
+      "hits": 3.0,
+      "hits_min": 3,
+      "hits_max": 3,
+      "tie_at_cutoff": false,
+      "expected": 1.0267763649962602,
+      "EF": 2.9217657342657346,
+      "excess": 1.9732236350037398,
+      "p": 0.08116006792948015,
+      "S_k": 1.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 264,
+      "k": 67,
+      "hits": 9.0,
+      "hits_min": 9,
+      "hits_max": 9,
+      "tie_at_cutoff": false,
+      "expected": 2.6459237097980552,
+      "EF": 3.4014586160108546,
+      "excess": 6.354076290201945,
+      "p": 0.0011686638421356448,
+      "S_k": 1.0
+     },
+     "auroc": 0.7841891308349025,
+     "spearman": 0.6368392260525055,
+     "S_k8": 1.0
+    },
+    "blosum62": {
+     "top26": {
+      "n": 6685,
+      "K": 264,
+      "k": 26,
+      "hits": 0.9454545454545455,
+      "hits_min": 0,
+      "hits_max": 2,
+      "tie_at_cutoff": true,
+      "expected": 1.0267763649962602,
+      "EF": 0.9207988980716255,
+      "excess": -0.08132181954171469,
+      "p": 0.6634129907828621,
+      "S_k": 0.7265993265993266
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 264,
+      "k": 67,
+      "hits": 2.8834355828220857,
+      "hits_min": 2,
+      "hits_max": 14,
+      "tie_at_cutoff": true,
+      "expected": 2.6459237097980552,
+      "EF": 1.0897652007669405,
+      "excess": 0.23751187302403043,
+      "p": 0.538297449264217,
+      "S_k": 1.0
+     },
+     "auroc": 0.6048728013667275,
+     "spearman": 0.24950839728448823,
+     "S_k8": 0.2720538720538721
+    },
+    "sap_llr": {
+     "top26": {
+      "n": 6685,
+      "K": 264,
+      "k": 26,
+      "hits": 5.0,
+      "hits_min": 5,
+      "hits_max": 5,
+      "tie_at_cutoff": false,
+      "expected": 1.0267763649962602,
+      "EF": 4.869609557109557,
+      "excess": 3.9732236350037398,
+      "p": 0.003074841908171043,
+      "S_k": 1.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 264,
+      "k": 67,
+      "hits": 6.0,
+      "hits_min": 6,
+      "hits_max": 6,
+      "tie_at_cutoff": false,
+      "expected": 2.6459237097980552,
+      "EF": 2.26763907734057,
+      "excess": 3.3540762902019448,
+      "p": 0.0479764357124989,
+      "S_k": 1.0
+     },
+     "auroc": 0.7828010481705389,
+     "spearman": 0.60399891560038,
+     "S_k8": 1.0
+    },
+    "esm2_llr": {
+     "top26": {
+      "n": 6685,
+      "K": 264,
+      "k": 26,
+      "hits": 3.0,
+      "hits_min": 3,
+      "hits_max": 3,
+      "tie_at_cutoff": false,
+      "expected": 1.0267763649962602,
+      "EF": 2.9217657342657346,
+      "excess": 1.9732236350037398,
+      "p": 0.08116006792948015,
+      "S_k": 1.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 264,
+      "k": 67,
+      "hits": 5.0,
+      "hits_min": 5,
+      "hits_max": 5,
+      "tie_at_cutoff": false,
+      "expected": 2.6459237097980552,
+      "EF": 1.8896992311171414,
+      "excess": 2.3540762902019448,
+      "p": 0.1241358333075382,
+      "S_k": 1.0
+     },
+     "auroc": 0.7789125879571293,
+     "spearman": 0.6503966289306806,
+     "S_k8": 1.0
+    },
+    "esm1v_llr": {
+     "top26": {
+      "n": 6685,
+      "K": 264,
+      "k": 26,
+      "hits": 3.0,
+      "hits_min": 3,
+      "hits_max": 3,
+      "tie_at_cutoff": false,
+      "expected": 1.0267763649962602,
+      "EF": 2.9217657342657346,
+      "excess": 1.9732236350037398,
+      "p": 0.08116006792948015,
+      "S_k": 1.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 264,
+      "k": 67,
+      "hits": 7.0,
+      "hits_min": 7,
+      "hits_max": 7,
+      "tie_at_cutoff": false,
+      "expected": 2.6459237097980552,
+      "EF": 2.645578923563998,
+      "excess": 4.354076290201945,
+      "p": 0.015928018349261414,
+      "S_k": 1.0
+     },
+     "auroc": 0.7358955935306971,
+     "spearman": 0.543296967597741,
+     "S_k8": 0.0
+    },
+    "random": {
+     "top26": {
+      "hits": 1.0267763649962602,
+      "expected": 1.0267763649962602,
+      "EF": 1.0,
+      "p": 1.0,
+      "excess": 0.0
+     },
+     "top1pct": {
+      "hits": 2.6459237097980552,
+      "expected": 2.6459237097980552,
+      "EF": 1.0,
+      "p": 1.0,
+      "excess": 0.0
+     },
+     "auroc": 0.5,
+     "S_k8": 0.27567209039014706
+    }
+   }
+  },
+  "2.0": {
+   "thr": 2.0,
+   "n": 6685,
+   "K": 1,
+   "k26": 26,
+   "k_top1pct": 67,
+   "methods": {
+    "zs_rank": {
+     "top26": {
+      "n": 6685,
+      "K": 1,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.0038893044128646224,
+      "EF": 0.0,
+      "excess": -0.0038893044128646224,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 1,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.010022438294689604,
+      "EF": 0.0,
+      "excess": -0.010022438294689604,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "auroc": 0.9741172950329144,
+     "spearman": 0.6368392260525055,
+     "S_k8": 0.0
+    },
+    "blosum62": {
+     "top26": {
+      "n": 6685,
+      "K": 1,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": true,
+      "expected": 0.0038893044128646224,
+      "EF": 0.0,
+      "excess": -0.0038893044128646224,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 1,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": true,
+      "expected": 0.010022438294689604,
+      "EF": 0.0,
+      "excess": -0.010022438294689604,
+      "p": 0.9999999999999998,
+      "S_k": 2.220446049250313e-16
+     },
+     "auroc": 0.12806702573309395,
+     "spearman": 0.24950839728448823,
+     "S_k8": 0.0
+    },
+    "sap_llr": {
+     "top26": {
+      "n": 6685,
+      "K": 1,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.0038893044128646224,
+      "EF": 0.0,
+      "excess": -0.0038893044128646224,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 1,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.010022438294689604,
+      "EF": 0.0,
+      "excess": -0.010022438294689604,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "auroc": 0.8943746259724715,
+     "spearman": 0.60399891560038,
+     "S_k8": 0.0
+    },
+    "esm2_llr": {
+     "top26": {
+      "n": 6685,
+      "K": 1,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.0038893044128646224,
+      "EF": 0.0,
+      "excess": -0.0038893044128646224,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 1,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.010022438294689604,
+      "EF": 0.0,
+      "excess": -0.010022438294689604,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "auroc": 0.9802513464991023,
+     "spearman": 0.6503966289306806,
+     "S_k8": 0.0
+    },
+    "esm1v_llr": {
+     "top26": {
+      "n": 6685,
+      "K": 1,
+      "k": 26,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.0038893044128646224,
+      "EF": 0.0,
+      "excess": -0.0038893044128646224,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "top1pct": {
+      "n": 6685,
+      "K": 1,
+      "k": 67,
+      "hits": 0.0,
+      "hits_min": 0,
+      "hits_max": 0,
+      "tie_at_cutoff": false,
+      "expected": 0.010022438294689604,
+      "EF": 0.0,
+      "excess": -0.010022438294689604,
+      "p": 1.0,
+      "S_k": 0.0
+     },
+     "auroc": 0.9826451226810293,
+     "spearman": 0.543296967597741,
+     "S_k8": 0.0
+    },
+    "random": {
+     "top26": {
+      "hits": 0.0038893044128646224,
+      "expected": 0.0038893044128646224,
+      "EF": 1.0,
+      "p": 1.0,
+      "excess": 0.0
+     },
+     "top1pct": {
+      "hits": 0.010022438294689604,
+      "expected": 0.010022438294689604,
+      "EF": 1.0,
+      "p": 1.0,
+      "excess": 0.0
+     },
+     "auroc": 0.5,
+     "S_k8": 0.0011967090501121547
+    }
+   }
+  }
+ },
+ "P1_improvers_ge15": [
+  {
+   "variant": "E218F",
+   "ratio": 2.133213976435848,
+   "zs_rank": 19101.0,
+   "rank_desc_avg": 174.0
+  },
+  {
+   "variant": "Y599M",
+   "ratio": 1.8402815050171704,
+   "zs_rank": 18364.5,
+   "rank_desc_avg": 378.0
+  },
+  {
+   "variant": "L226Q",
+   "ratio": 1.6638418745291916,
+   "zs_rank": 18058.0,
+   "rank_desc_avg": 452.0
+  },
+  {
+   "variant": "A24H",
+   "ratio": 1.5144684047572772,
+   "zs_rank": 12197.0,
+   "rank_desc_avg": 2584.0
+  }
+ ],
+ "P2": {
+  "1.5": {
+   "thr": 1.5,
+   "set": "T1 (birincil)",
+   "methods": {
+    "zs_rank": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.5,
+       "excess": 1.5,
+       "EF": 4.0,
+       "p_panel": 0.045454545454545456,
+       "tie_at_cutoff": false,
+       "auroc": 0.9444444444444444,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9050980585968623
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.0,
+       "expected": 0.3142857142857143,
+       "excess": 0.6857142857142857,
+       "EF": 3.181818181818182,
+       "p_panel": 0.28494612183932566,
+       "tie_at_cutoff": false,
+       "auroc": 0.8464052287581699,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3812919182906966
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.5,
+      "Q51559": 0.6857142857142857
+     },
+     "boot": {
+      "mean": 1.092857142857143,
+      "lo": 0.6857142857142857,
+      "hi": 1.5,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.06924835277895021,
+     "mean_excess_over_panels": 1.092857142857143
+    },
+    "blosum62": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 0.4000000000000001,
+       "expected": 0.5,
+       "excess": -0.09999999999999992,
+       "EF": 0.8000000000000002,
+       "p_panel": 0.781818181818182,
+       "tie_at_cutoff": true,
+       "auroc": 0.5740740740740741,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.41649530467436185
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.7619047619047619,
+       "expected": 0.3142857142857143,
+       "excess": 1.4476190476190476,
+       "EF": 5.6060606060606055,
+       "p_panel": 0.12004867070054308,
+       "tie_at_cutoff": true,
+       "auroc": 0.9215686274509803,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.27226287743984484
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": -0.09999999999999992,
+      "Q51559": 1.4476190476190476
+     },
+     "boot": {
+      "mean": 0.6738095238095239,
+      "lo": -0.09999999999999992,
+      "hi": 1.4476190476190476,
+      "p_boot_le0": 0.23888055972013994,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.3159192463821493,
+     "mean_excess_over_panels": 0.6738095238095239
+    },
+    "sap_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.5,
+       "excess": 1.5,
+       "EF": 4.0,
+       "p_panel": 0.045454545454545456,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9141870411815418
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.0,
+       "expected": 0.3142857142857143,
+       "excess": 0.6857142857142857,
+       "EF": 3.181818181818182,
+       "p_panel": 0.28494612183932566,
+       "tie_at_cutoff": false,
+       "auroc": 0.6503267973856209,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3080481990146324
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.5,
+      "Q51559": 0.6857142857142857
+     },
+     "boot": {
+      "mean": 1.092857142857143,
+      "lo": 0.6857142857142857,
+      "hi": 1.5,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.06924835277895021,
+     "mean_excess_over_panels": 1.092857142857143
+    },
+    "esm2_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.5,
+       "excess": 1.5,
+       "EF": 4.0,
+       "p_panel": 0.045454545454545456,
+       "tie_at_cutoff": false,
+       "auroc": 0.9259259259259259,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.8826633501063164
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.0,
+       "expected": 0.3142857142857143,
+       "excess": 0.6857142857142857,
+       "EF": 3.181818181818182,
+       "p_panel": 0.28494612183932566,
+       "tie_at_cutoff": false,
+       "auroc": 0.8660130718954249,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.40367626565883064
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.5,
+      "Q51559": 0.6857142857142857
+     },
+     "boot": {
+      "mean": 1.092857142857143,
+      "lo": 0.6857142857142857,
+      "hi": 1.5,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.06924835277895021,
+     "mean_excess_over_panels": 1.092857142857143
+    },
+    "esm1v_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.5,
+       "excess": 1.5,
+       "EF": 4.0,
+       "p_panel": 0.045454545454545456,
+       "tie_at_cutoff": false,
+       "auroc": 0.9259259259259259,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9036791441564668
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.0,
+       "expected": 0.3142857142857143,
+       "excess": 0.6857142857142857,
+       "EF": 3.181818181818182,
+       "p_panel": 0.28494612183932566,
+       "tie_at_cutoff": false,
+       "auroc": 0.8202614379084967,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.30971072671517935
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.5,
+      "Q51559": 0.6857142857142857
+     },
+     "boot": {
+      "mean": 1.092857142857143,
+      "lo": 0.6857142857142857,
+      "hi": 1.5,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.06924835277895021,
+     "mean_excess_over_panels": 1.092857142857143
+    }
+   }
+  },
+  "1.0": {
+   "thr": 1.0,
+   "set": "T1 (birincil)",
+   "methods": {
+    "zs_rank": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.6666666666666666,
+       "excess": 1.3333333333333335,
+       "EF": 3.0,
+       "p_panel": 0.09090909090909091,
+       "tie_at_cutoff": false,
+       "auroc": 0.984375,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9050980585968623
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 4.0,
+       "expected": 1.361904761904762,
+       "excess": 2.638095238095238,
+       "EF": 2.937062937062937,
+       "p_panel": 0.029183165551956432,
+       "tie_at_cutoff": false,
+       "auroc": 0.7600334448160535,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3812919182906966
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.3333333333333335,
+      "Q51559": 2.638095238095238
+     },
+     "boot": {
+      "mean": 1.9857142857142858,
+      "lo": 1.3333333333333335,
+      "hi": 2.638095238095238,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.018390855611330435,
+     "mean_excess_over_panels": 1.9857142857142858
+    },
+    "blosum62": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 0.6000000000000001,
+       "expected": 0.6666666666666666,
+       "excess": -0.06666666666666654,
+       "EF": 0.9000000000000001,
+       "p_panel": 0.7454545454545456,
+       "tie_at_cutoff": true,
+       "auroc": 0.640625,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.41649530467436185
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 4.0476190476190474,
+       "expected": 1.361904761904762,
+       "excess": 2.6857142857142855,
+       "EF": 2.9720279720279716,
+       "p_panel": 0.07596457873621587,
+       "tie_at_cutoff": true,
+       "auroc": 0.8014214046822743,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.27226287743984484
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": -0.06666666666666654,
+      "Q51559": 2.6857142857142855
+     },
+     "boot": {
+      "mean": 1.3095238095238095,
+      "lo": -0.06666666666666654,
+      "hi": 2.6857142857142855,
+      "p_boot_le0": 0.23888055972013994,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.21922164564556834,
+     "mean_excess_over_panels": 1.3095238095238095
+    },
+    "sap_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.6666666666666666,
+       "excess": 1.3333333333333335,
+       "EF": 3.0,
+       "p_panel": 0.09090909090909091,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9141870411815418
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 3.0,
+       "expected": 1.361904761904762,
+       "excess": 1.638095238095238,
+       "EF": 2.2027972027972025,
+       "p_panel": 0.1360327933567964,
+       "tie_at_cutoff": false,
+       "auroc": 0.7023411371237458,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3080481990146324
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.3333333333333335,
+      "Q51559": 1.638095238095238
+     },
+     "boot": {
+      "mean": 1.4857142857142858,
+      "lo": 1.3333333333333335,
+      "hi": 1.638095238095238,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.0666901334275412,
+     "mean_excess_over_panels": 1.4857142857142858
+    },
+    "esm2_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.6666666666666666,
+       "excess": 1.3333333333333335,
+       "EF": 3.0,
+       "p_panel": 0.09090909090909091,
+       "tie_at_cutoff": false,
+       "auroc": 0.9375,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.8826633501063164
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 3.0,
+       "expected": 1.361904761904762,
+       "excess": 1.638095238095238,
+       "EF": 2.2027972027972025,
+       "p_panel": 0.1360327933567964,
+       "tie_at_cutoff": false,
+       "auroc": 0.7575250836120402,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.40367626565883064
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.3333333333333335,
+      "Q51559": 1.638095238095238
+     },
+     "boot": {
+      "mean": 1.4857142857142858,
+      "lo": 1.3333333333333335,
+      "hi": 1.638095238095238,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.0666901334275412,
+     "mean_excess_over_panels": 1.4857142857142858
+    },
+    "esm1v_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.6666666666666666,
+       "excess": 1.3333333333333335,
+       "EF": 3.0,
+       "p_panel": 0.09090909090909091,
+       "tie_at_cutoff": false,
+       "auroc": 0.96875,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9036791441564668
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 3.0,
+       "expected": 1.361904761904762,
+       "excess": 1.638095238095238,
+       "EF": 2.2027972027972025,
+       "p_panel": 0.1360327933567964,
+       "tie_at_cutoff": false,
+       "auroc": 0.7140468227424749,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.30971072671517935
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.3333333333333335,
+      "Q51559": 1.638095238095238
+     },
+     "boot": {
+      "mean": 1.4857142857142858,
+      "lo": 1.3333333333333335,
+      "hi": 1.638095238095238,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.0666901334275412,
+     "mean_excess_over_panels": 1.4857142857142858
+    }
+   }
+  },
+  "2.0": {
+   "thr": 2.0,
+   "set": "T1 (birincil)",
+   "methods": {
+    "zs_rank": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.3333333333333333,
+       "excess": 1.6666666666666667,
+       "EF": 6.0,
+       "p_panel": 0.015151515151515152,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9050980585968623
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.0,
+       "expected": 0.10476190476190476,
+       "excess": -0.10476190476190476,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.7211538461538461,
+       "S_k": 0.0,
+       "k_S": 8,
+       "spearman": 0.3812919182906966
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.6666666666666667,
+      "Q51559": -0.10476190476190476
+     },
+     "boot": {
+      "mean": 0.780952380952381,
+      "lo": -0.10476190476190476,
+      "hi": 1.6666666666666667,
+      "p_boot_le0": 0.2493753123438281,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.07863113245494587,
+     "mean_excess_over_panels": 0.780952380952381
+    },
+    "blosum62": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 0.20000000000000004,
+       "expected": 0.3333333333333333,
+       "excess": -0.13333333333333328,
+       "EF": 0.6000000000000002,
+       "p_panel": 0.8636363636363638,
+       "tie_at_cutoff": true,
+       "auroc": 0.475,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.41649530467436185
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.38095238095238093,
+       "expected": 0.10476190476190476,
+       "excess": 0.27619047619047615,
+       "EF": 3.6363636363636362,
+       "p_panel": 0.6589569160997732,
+       "tie_at_cutoff": true,
+       "auroc": 0.875,
+       "S_k": 0.23809523809523814,
+       "k_S": 8,
+       "spearman": 0.27226287743984484
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": -0.13333333333333328,
+      "Q51559": 0.27619047619047615
+     },
+     "boot": {
+      "mean": 0.07142857142857144,
+      "lo": -0.13333333333333328,
+      "hi": 0.27619047619047615,
+      "p_boot_le0": 0.23888055972013994,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.889900688989066,
+     "mean_excess_over_panels": 0.07142857142857144
+    },
+    "sap_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.3333333333333333,
+       "excess": 1.6666666666666667,
+       "EF": 6.0,
+       "p_panel": 0.015151515151515152,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9141870411815418
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.0,
+       "expected": 0.10476190476190476,
+       "excess": -0.10476190476190476,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.47115384615384615,
+       "S_k": 0.0,
+       "k_S": 8,
+       "spearman": 0.3080481990146324
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.6666666666666667,
+      "Q51559": -0.10476190476190476
+     },
+     "boot": {
+      "mean": 0.780952380952381,
+      "lo": -0.10476190476190476,
+      "hi": 1.6666666666666667,
+      "p_boot_le0": 0.2493753123438281,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.07863113245494587,
+     "mean_excess_over_panels": 0.780952380952381
+    },
+    "esm2_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.3333333333333333,
+       "excess": 1.6666666666666667,
+       "EF": 6.0,
+       "p_panel": 0.015151515151515152,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.8826633501063164
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.0,
+       "expected": 0.10476190476190476,
+       "excess": -0.10476190476190476,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.7884615384615384,
+       "S_k": 0.0,
+       "k_S": 8,
+       "spearman": 0.40367626565883064
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.6666666666666667,
+      "Q51559": -0.10476190476190476
+     },
+     "boot": {
+      "mean": 0.780952380952381,
+      "lo": -0.10476190476190476,
+      "hi": 1.6666666666666667,
+      "p_boot_le0": 0.2493753123438281,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.07863113245494587,
+     "mean_excess_over_panels": 0.780952380952381
+    },
+    "esm1v_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.3333333333333333,
+       "excess": 1.6666666666666667,
+       "EF": 6.0,
+       "p_panel": 0.015151515151515152,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9036791441564668
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.0,
+       "expected": 0.10476190476190476,
+       "excess": -0.10476190476190476,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.6826923076923077,
+       "S_k": 0.0,
+       "k_S": 8,
+       "spearman": 0.30971072671517935
+      }
+     ],
+     "n_panels_total": 2,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.6666666666666667,
+      "Q51559": -0.10476190476190476
+     },
+     "boot": {
+      "mean": 0.780952380952381,
+      "lo": -0.10476190476190476,
+      "hi": 1.6666666666666667,
+      "p_boot_le0": 0.2493753123438281,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.07863113245494587,
+     "mean_excess_over_panels": 0.780952380952381
+    }
+   }
+  }
+ },
+ "P2_T1plusT2_supplementary": {
+  "1.5": {
+   "thr": 1.5,
+   "set": "T1+T2 (ek)",
+   "methods": {
+    "zs_rank": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.5,
+       "excess": 1.5,
+       "EF": 4.0,
+       "p_panel": 0.045454545454545456,
+       "tie_at_cutoff": false,
+       "auroc": 0.9444444444444444,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9050980585968623
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 3,
+       "eligible": true,
+       "k": 1,
+       "hits": 0.0,
+       "expected": 0.3,
+       "excess": -0.3,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": true,
+       "auroc": 0.42857142857142855,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.40923270643159776
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.0,
+       "expected": 0.3142857142857143,
+       "excess": 0.6857142857142857,
+       "EF": 3.181818181818182,
+       "p_panel": 0.28494612183932566,
+       "tie_at_cutoff": false,
+       "auroc": 0.8464052287581699,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3812919182906966
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": 1.5,
+      "P49768": -0.3,
+      "Q51559": 0.6857142857142857
+     },
+     "boot": {
+      "mean": 0.6285714285714286,
+      "lo": -0.3,
+      "hi": 1.5,
+      "p_boot_le0": 0.03498250874562719,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.19159412475010573,
+     "mean_excess_over_panels": 0.6285714285714286
+    },
+    "blosum62": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 0.4000000000000001,
+       "expected": 0.5,
+       "excess": -0.09999999999999992,
+       "EF": 0.8000000000000002,
+       "p_panel": 0.781818181818182,
+       "tie_at_cutoff": true,
+       "auroc": 0.5740740740740741,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.41649530467436185
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 3,
+       "eligible": true,
+       "k": 1,
+       "hits": 0.0,
+       "expected": 0.3,
+       "excess": -0.3,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.6666666666666666,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.4986237133563876
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.7619047619047619,
+       "expected": 0.3142857142857143,
+       "excess": 1.4476190476190476,
+       "EF": 5.6060606060606055,
+       "p_panel": 0.12004867070054308,
+       "tie_at_cutoff": true,
+       "auroc": 0.9215686274509803,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.27226287743984484
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": -0.09999999999999992,
+      "P49768": -0.3,
+      "Q51559": 1.4476190476190476
+     },
+     "boot": {
+      "mean": 0.34920634920634924,
+      "lo": -0.3,
+      "hi": 1.4476190476190476,
+      "p_boot_le0": 0.2868565717141429,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.5786188023588574,
+     "mean_excess_over_panels": 0.34920634920634924
+    },
+    "sap_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.5,
+       "excess": 1.5,
+       "EF": 4.0,
+       "p_panel": 0.045454545454545456,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9141870411815418
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 3,
+       "eligible": true,
+       "k": 1,
+       "hits": 0.0,
+       "expected": 0.3,
+       "excess": -0.3,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.42857142857142855,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3414697626586983
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.0,
+       "expected": 0.3142857142857143,
+       "excess": 0.6857142857142857,
+       "EF": 3.181818181818182,
+       "p_panel": 0.28494612183932566,
+       "tie_at_cutoff": false,
+       "auroc": 0.6503267973856209,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3080481990146324
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": 1.5,
+      "P49768": -0.3,
+      "Q51559": 0.6857142857142857
+     },
+     "boot": {
+      "mean": 0.6285714285714286,
+      "lo": -0.3,
+      "hi": 1.5,
+      "p_boot_le0": 0.03498250874562719,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.19159412475010573,
+     "mean_excess_over_panels": 0.6285714285714286
+    },
+    "esm2_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.5,
+       "excess": 1.5,
+       "EF": 4.0,
+       "p_panel": 0.045454545454545456,
+       "tie_at_cutoff": false,
+       "auroc": 0.9259259259259259,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.8826633501063164
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 3,
+       "eligible": true,
+       "k": 1,
+       "hits": 0.0,
+       "expected": 0.3,
+       "excess": -0.3,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.38095238095238093,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.2743953449935969
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.0,
+       "expected": 0.3142857142857143,
+       "excess": 0.6857142857142857,
+       "EF": 3.181818181818182,
+       "p_panel": 0.28494612183932566,
+       "tie_at_cutoff": false,
+       "auroc": 0.8660130718954249,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.40367626565883064
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": 1.5,
+      "P49768": -0.3,
+      "Q51559": 0.6857142857142857
+     },
+     "boot": {
+      "mean": 0.6285714285714286,
+      "lo": -0.3,
+      "hi": 1.5,
+      "p_boot_le0": 0.03498250874562719,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.19159412475010573,
+     "mean_excess_over_panels": 0.6285714285714286
+    },
+    "esm1v_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 3,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.5,
+       "excess": 1.5,
+       "EF": 4.0,
+       "p_panel": 0.045454545454545456,
+       "tie_at_cutoff": false,
+       "auroc": 0.9259259259259259,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9036791441564668
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 3,
+       "eligible": true,
+       "k": 1,
+       "hits": 0.0,
+       "expected": 0.3,
+       "excess": -0.3,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.5714285714285714,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.597572084652722
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 3,
+       "eligible": true,
+       "k": 11,
+       "hits": 1.0,
+       "expected": 0.3142857142857143,
+       "excess": 0.6857142857142857,
+       "EF": 3.181818181818182,
+       "p_panel": 0.28494612183932566,
+       "tie_at_cutoff": false,
+       "auroc": 0.8202614379084967,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.30971072671517935
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": 1.5,
+      "P49768": -0.3,
+      "Q51559": 0.6857142857142857
+     },
+     "boot": {
+      "mean": 0.6285714285714286,
+      "lo": -0.3,
+      "hi": 1.5,
+      "p_boot_le0": 0.03498250874562719,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.19159412475010573,
+     "mean_excess_over_panels": 0.6285714285714286
+    }
+   }
+  },
+  "1.0": {
+   "thr": 1.0,
+   "set": "T1+T2 (ek)",
+   "methods": {
+    "zs_rank": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.6666666666666666,
+       "excess": 1.3333333333333335,
+       "EF": 3.0,
+       "p_panel": 0.09090909090909091,
+       "tie_at_cutoff": false,
+       "auroc": 0.984375,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9050980585968623
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 5,
+       "eligible": true,
+       "k": 1,
+       "hits": 1.0,
+       "expected": 0.5,
+       "excess": 0.5,
+       "EF": 2.0,
+       "p_panel": 0.5,
+       "tie_at_cutoff": true,
+       "auroc": 0.76,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.40923270643159776
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 4.0,
+       "expected": 1.361904761904762,
+       "excess": 2.638095238095238,
+       "EF": 2.937062937062937,
+       "p_panel": 0.029183165551956432,
+       "tie_at_cutoff": false,
+       "auroc": 0.7600334448160535,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3812919182906966
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": 1.3333333333333335,
+      "P49768": 0.5,
+      "Q51559": 2.638095238095238
+     },
+     "boot": {
+      "mean": 1.4904761904761905,
+      "lo": 0.5,
+      "hi": 2.638095238095238,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.03922732277229998,
+     "mean_excess_over_panels": 1.4904761904761905
+    },
+    "blosum62": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 0.6000000000000001,
+       "expected": 0.6666666666666666,
+       "excess": -0.06666666666666654,
+       "EF": 0.9000000000000001,
+       "p_panel": 0.7454545454545456,
+       "tie_at_cutoff": true,
+       "auroc": 0.640625,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.41649530467436185
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 5,
+       "eligible": true,
+       "k": 1,
+       "hits": 1.0,
+       "expected": 0.5,
+       "excess": 0.5,
+       "EF": 2.0,
+       "p_panel": 0.5,
+       "tie_at_cutoff": false,
+       "auroc": 0.78,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.4986237133563876
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 4.0476190476190474,
+       "expected": 1.361904761904762,
+       "excess": 2.6857142857142855,
+       "EF": 2.9720279720279716,
+       "p_panel": 0.07596457873621587,
+       "tie_at_cutoff": true,
+       "auroc": 0.8014214046822743,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.27226287743984484
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": -0.06666666666666654,
+      "P49768": 0.5,
+      "Q51559": 2.6857142857142855
+     },
+     "boot": {
+      "mean": 1.0396825396825398,
+      "lo": -0.06666666666666654,
+      "hi": 2.6857142857142855,
+      "p_boot_le0": 0.03948025987006497,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.30910066512927403,
+     "mean_excess_over_panels": 1.0396825396825398
+    },
+    "sap_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.6666666666666666,
+       "excess": 1.3333333333333335,
+       "EF": 3.0,
+       "p_panel": 0.09090909090909091,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9141870411815418
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 5,
+       "eligible": true,
+       "k": 1,
+       "hits": 1.0,
+       "expected": 0.5,
+       "excess": 0.5,
+       "EF": 2.0,
+       "p_panel": 0.5,
+       "tie_at_cutoff": false,
+       "auroc": 0.72,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3414697626586983
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 3.0,
+       "expected": 1.361904761904762,
+       "excess": 1.638095238095238,
+       "EF": 2.2027972027972025,
+       "p_panel": 0.1360327933567964,
+       "tie_at_cutoff": false,
+       "auroc": 0.7023411371237458,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.3080481990146324
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": 1.3333333333333335,
+      "P49768": 0.5,
+      "Q51559": 1.638095238095238
+     },
+     "boot": {
+      "mean": 1.1571428571428573,
+      "lo": 0.5,
+      "hi": 1.6380952380952383,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.11760096845645548,
+     "mean_excess_over_panels": 1.1571428571428573
+    },
+    "esm2_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.6666666666666666,
+       "excess": 1.3333333333333335,
+       "EF": 3.0,
+       "p_panel": 0.09090909090909091,
+       "tie_at_cutoff": false,
+       "auroc": 0.9375,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.8826633501063164
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 5,
+       "eligible": true,
+       "k": 1,
+       "hits": 1.0,
+       "expected": 0.5,
+       "excess": 0.5,
+       "EF": 2.0,
+       "p_panel": 0.5,
+       "tie_at_cutoff": false,
+       "auroc": 0.64,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.2743953449935969
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 3.0,
+       "expected": 1.361904761904762,
+       "excess": 1.638095238095238,
+       "EF": 2.2027972027972025,
+       "p_panel": 0.1360327933567964,
+       "tie_at_cutoff": false,
+       "auroc": 0.7575250836120402,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.40367626565883064
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": 1.3333333333333335,
+      "P49768": 0.5,
+      "Q51559": 1.638095238095238
+     },
+     "boot": {
+      "mean": 1.1571428571428573,
+      "lo": 0.5,
+      "hi": 1.6380952380952383,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.11760096845645548,
+     "mean_excess_over_panels": 1.1571428571428573
+    },
+    "esm1v_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 4,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.6666666666666666,
+       "excess": 1.3333333333333335,
+       "EF": 3.0,
+       "p_panel": 0.09090909090909091,
+       "tie_at_cutoff": false,
+       "auroc": 0.96875,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9036791441564668
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 5,
+       "eligible": true,
+       "k": 1,
+       "hits": 1.0,
+       "expected": 0.5,
+       "excess": 0.5,
+       "EF": 2.0,
+       "p_panel": 0.5,
+       "tie_at_cutoff": false,
+       "auroc": 0.88,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.597572084652722
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 13,
+       "eligible": true,
+       "k": 11,
+       "hits": 3.0,
+       "expected": 1.361904761904762,
+       "excess": 1.638095238095238,
+       "EF": 2.2027972027972025,
+       "p_panel": 0.1360327933567964,
+       "tie_at_cutoff": false,
+       "auroc": 0.7140468227424749,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.30971072671517935
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 3,
+     "n_enzymes_included": 3,
+     "enzyme_means": {
+      "O54728": 1.3333333333333335,
+      "P49768": 0.5,
+      "Q51559": 1.638095238095238
+     },
+     "boot": {
+      "mean": 1.1571428571428573,
+      "lo": 0.5,
+      "hi": 1.6380952380952383,
+      "p_boot_le0": 0.0004997501249375312,
+      "n_clusters": 3,
+      "n_distinct_boot_means": 10
+     },
+     "fisher_p": 0.11760096845645548,
+     "mean_excess_over_panels": 1.1571428571428573
+    }
+   }
+  },
+  "2.0": {
+   "thr": 2.0,
+   "set": "T1+T2 (ek)",
+   "methods": {
+    "zs_rank": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.3333333333333333,
+       "excess": 1.6666666666666667,
+       "EF": 6.0,
+       "p_panel": 0.015151515151515152,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9050980585968623
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 0,
+       "eligible": false
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.0,
+       "expected": 0.10476190476190476,
+       "excess": -0.10476190476190476,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.7211538461538461,
+       "S_k": 0.0,
+       "k_S": 8,
+       "spearman": 0.3812919182906966
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.6666666666666667,
+      "Q51559": -0.10476190476190476
+     },
+     "boot": {
+      "mean": 0.780952380952381,
+      "lo": -0.10476190476190476,
+      "hi": 1.6666666666666667,
+      "p_boot_le0": 0.2493753123438281,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.07863113245494587,
+     "mean_excess_over_panels": 0.780952380952381
+    },
+    "blosum62": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 0.20000000000000004,
+       "expected": 0.3333333333333333,
+       "excess": -0.13333333333333328,
+       "EF": 0.6000000000000002,
+       "p_panel": 0.8636363636363638,
+       "tie_at_cutoff": true,
+       "auroc": 0.475,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.41649530467436185
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 0,
+       "eligible": false
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.38095238095238093,
+       "expected": 0.10476190476190476,
+       "excess": 0.27619047619047615,
+       "EF": 3.6363636363636362,
+       "p_panel": 0.6589569160997732,
+       "tie_at_cutoff": true,
+       "auroc": 0.875,
+       "S_k": 0.23809523809523814,
+       "k_S": 8,
+       "spearman": 0.27226287743984484
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": -0.13333333333333328,
+      "Q51559": 0.27619047619047615
+     },
+     "boot": {
+      "mean": 0.07142857142857144,
+      "lo": -0.13333333333333328,
+      "hi": 0.27619047619047615,
+      "p_boot_le0": 0.23888055972013994,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.889900688989066,
+     "mean_excess_over_panels": 0.07142857142857144
+    },
+    "sap_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.3333333333333333,
+       "excess": 1.6666666666666667,
+       "EF": 6.0,
+       "p_panel": 0.015151515151515152,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9141870411815418
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 0,
+       "eligible": false
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.0,
+       "expected": 0.10476190476190476,
+       "excess": -0.10476190476190476,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.47115384615384615,
+       "S_k": 0.0,
+       "k_S": 8,
+       "spearman": 0.3080481990146324
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.6666666666666667,
+      "Q51559": -0.10476190476190476
+     },
+     "boot": {
+      "mean": 0.780952380952381,
+      "lo": -0.10476190476190476,
+      "hi": 1.6666666666666667,
+      "p_boot_le0": 0.2493753123438281,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.07863113245494587,
+     "mean_excess_over_panels": 0.780952380952381
+    },
+    "esm2_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.3333333333333333,
+       "excess": 1.6666666666666667,
+       "EF": 6.0,
+       "p_panel": 0.015151515151515152,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.8826633501063164
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 0,
+       "eligible": false
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.0,
+       "expected": 0.10476190476190476,
+       "excess": -0.10476190476190476,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.7884615384615384,
+       "S_k": 0.0,
+       "k_S": 8,
+       "spearman": 0.40367626565883064
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.6666666666666667,
+      "Q51559": -0.10476190476190476
+     },
+     "boot": {
+      "mean": 0.780952380952381,
+      "lo": -0.10476190476190476,
+      "hi": 1.6666666666666667,
+      "p_boot_le0": 0.2493753123438281,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.07863113245494587,
+     "mean_excess_over_panels": 0.780952380952381
+    },
+    "esm1v_llr": {
+     "panels": [
+      {
+       "panel_id": "VMH|O54728_activity",
+       "enzyme": "O54728",
+       "tier": "T1",
+       "n": 12,
+       "K": 2,
+       "eligible": true,
+       "k": 2,
+       "hits": 2.0,
+       "expected": 0.3333333333333333,
+       "excess": 1.6666666666666667,
+       "EF": 6.0,
+       "p_panel": 0.015151515151515152,
+       "tie_at_cutoff": false,
+       "auroc": 1.0,
+       "S_k": 1.0,
+       "k_S": 8,
+       "spearman": 0.9036791441564668
+      },
+      {
+       "panel_id": "VMH|P49768_1_activity",
+       "enzyme": "P49768",
+       "tier": "T2",
+       "n": 10,
+       "K": 0,
+       "eligible": false
+      },
+      {
+       "panel_id": "VMH|Q51559_activity",
+       "enzyme": "Q51559",
+       "tier": "T1",
+       "n": 105,
+       "K": 1,
+       "eligible": true,
+       "k": 11,
+       "hits": 0.0,
+       "expected": 0.10476190476190476,
+       "excess": -0.10476190476190476,
+       "EF": 0.0,
+       "p_panel": 1.0,
+       "tie_at_cutoff": false,
+       "auroc": 0.6826923076923077,
+       "S_k": 0.0,
+       "k_S": 8,
+       "spearman": 0.30971072671517935
+      }
+     ],
+     "n_panels_total": 3,
+     "n_panels_included": 2,
+     "n_enzymes_included": 2,
+     "enzyme_means": {
+      "O54728": 1.6666666666666667,
+      "Q51559": -0.10476190476190476
+     },
+     "boot": {
+      "mean": 0.780952380952381,
+      "lo": -0.10476190476190476,
+      "hi": 1.6666666666666667,
+      "p_boot_le0": 0.2493753123438281,
+      "n_clusters": 2,
+      "n_distinct_boot_means": 3
+     },
+     "fisher_p": 0.07863113245494587,
+     "mean_excess_over_panels": 0.780952380952381
+    }
+   }
+  }
+ },
+ "decision": {
+  "1.5": {
+   "label": "esik>=1.5",
+   "P1_p_raw": 1.0,
+   "P1_EF26": 0.0,
+   "P1_hits": 0.0,
+   "P2_estimable": true,
+   "P2_mean": 1.092857142857143,
+   "P2_lo": 0.6857142857142857,
+   "P2_hi": 1.5,
+   "P2_p_raw": 0.0004997501249375312,
+   "holm_adj": {
+    "P2": 0.0009995002498750624,
+    "P1": 1.0
+   },
+   "P1_uyumlu": false,
+   "P2_uyumlu": true,
+   "alt_holm_with_fisher_P2": {
+    "P2": 0.13849670555790042,
+    "P1": 1.0
+   },
+   "alt_P1_uyumlu_fisher": false,
+   "verdict": "yalnız P2 (çok enzimli) için uyumlu"
+  },
+  "1.0": {
+   "label": "esik>=1.0",
+   "P1_p_raw": 0.08116006792948015,
+   "P1_EF26": 2.9217657342657346,
+   "P1_hits": 3.0,
+   "P2_estimable": true,
+   "P2_mean": 1.9857142857142858,
+   "P2_lo": 1.3333333333333335,
+   "P2_hi": 2.638095238095238,
+   "P2_p_raw": 0.0004997501249375312,
+   "holm_adj": {
+    "P2": 0.0009995002498750624,
+    "P1": 0.08116006792948015
+   },
+   "P1_uyumlu": false,
+   "P2_uyumlu": true,
+   "alt_holm_with_fisher_P2": {
+    "P2": 0.03678171122266087,
+    "P1": 0.08116006792948015
+   },
+   "alt_P1_uyumlu_fisher": false,
+   "verdict": "yalnız P2 (çok enzimli) için uyumlu"
+  },
+  "2.0": {
+   "label": "esik>=2.0",
+   "P1_p_raw": 1.0,
+   "P1_EF26": 0.0,
+   "P1_hits": 0.0,
+   "P2_estimable": true,
+   "P2_mean": 0.780952380952381,
+   "P2_lo": -0.10476190476190476,
+   "P2_hi": 1.6666666666666667,
+   "P2_p_raw": 0.2493753123438281,
+   "holm_adj": {
+    "P2": 0.4987506246876562,
+    "P1": 1.0
+   },
+   "P1_uyumlu": false,
+   "P2_uyumlu": false,
+   "alt_holm_with_fisher_P2": {
+    "P2": 0.15726226490989173,
+    "P1": 1.0
+   },
+   "alt_P1_uyumlu_fisher": false,
+   "verdict": "bu veride uyum gösterilemedi"
+  }
+ },
+ "decision_T1plusT2": {
+  "1.5": {
+   "label": "esik>=1.5, T1+T2",
+   "P1_p_raw": 1.0,
+   "P1_EF26": 0.0,
+   "P1_hits": 0.0,
+   "P2_estimable": true,
+   "P2_mean": 0.6285714285714286,
+   "P2_lo": -0.3,
+   "P2_hi": 1.5,
+   "P2_p_raw": 0.03498250874562719,
+   "holm_adj": {
+    "P2": 0.06996501749125437,
+    "P1": 1.0
+   },
+   "P1_uyumlu": false,
+   "P2_uyumlu": false,
+   "alt_holm_with_fisher_P2": {
+    "P2": 0.38318824950021146,
+    "P1": 1.0
+   },
+   "alt_P1_uyumlu_fisher": false,
+   "verdict": "bu veride uyum gösterilemedi"
+  },
+  "1.0": {
+   "label": "esik>=1.0, T1+T2",
+   "P1_p_raw": 0.08116006792948015,
+   "P1_EF26": 2.9217657342657346,
+   "P1_hits": 3.0,
+   "P2_estimable": true,
+   "P2_mean": 1.4904761904761905,
+   "P2_lo": 0.5,
+   "P2_hi": 2.638095238095238,
+   "P2_p_raw": 0.0004997501249375312,
+   "holm_adj": {
+    "P2": 0.0009995002498750624,
+    "P1": 0.08116006792948015
+   },
+   "P1_uyumlu": false,
+   "P2_uyumlu": true,
+   "alt_holm_with_fisher_P2": {
+    "P2": 0.07845464554459997,
+    "P1": 0.08116006792948015
+   },
+   "alt_P1_uyumlu_fisher": false,
+   "verdict": "yalnız P2 (çok enzimli) için uyumlu"
+  },
+  "2.0": {
+   "label": "esik>=2.0, T1+T2",
+   "P1_p_raw": 1.0,
+   "P1_EF26": 0.0,
+   "P1_hits": 0.0,
+   "P2_estimable": true,
+   "P2_mean": 0.780952380952381,
+   "P2_lo": -0.10476190476190476,
+   "P2_hi": 1.6666666666666667,
+   "P2_p_raw": 0.2493753123438281,
+   "holm_adj": {
+    "P2": 0.4987506246876562,
+    "P1": 1.0
+   },
+   "P1_uyumlu": false,
+   "P2_uyumlu": false,
+   "alt_holm_with_fisher_P2": {
+    "P2": 0.15726226490989173,
+    "P1": 1.0
+   },
+   "alt_P1_uyumlu_fisher": false,
+   "verdict": "bu veride uyum gösterilemedi"
+  }
+ },
+ "panel_exclusion_summary": {
+  "total_rows": 481,
+  "by_reason_T1": {
+   "accession_in_seen_set": 329,
+   "lt10_singles_or_no_WT_reference": 93,
+   "readout_not_allowed": 22,
+   "sequence_cluster_overlap_with_seen": 17,
+   "same_source_paper_not_identifiable": 5,
+   "no_improver_or_no_non_improver_at_1.5": 5,
+   "no_uniprot_accession_resolvable": 5,
+   "numbering_gate_failed": 3,
+   "ELIGIBLE": 2
+  },
+  "eligible_T1": 2,
+  "eligible_T2_only": 1
+ },
+ "seen_context": {
+  "kaynak": "D:/ISEF2/Plan/Cozum/veri_taramasi/B_yerel_envanter.md bolum 3.2 (birebir kopya; görülmüş set, doğrulama sayılmaz)",
+  "etiket": ">=1,0x iyilestirici; hazir skor zs_rank; beraberlik bozma: veri sirasi",
+  "rows": [
+   [
+    "SrIRED",
+    "0,635",
+    "1 / 0,77",
+    "3 / 1,91",
+    "7 / 4,98",
+    "0,374"
+   ],
+   [
+    "PafA kcat",
+    "0,678",
+    "1 / 1,22",
+    "5 / 3,05",
+    "11 / 7,93",
+    "0,467"
+   ],
+   [
+    "PafA kcat/KM (cMUP)",
+    "0,689",
+    "1 / 1,46",
+    "4 / 3,65",
+    "10 / 9,50",
+    "0,469"
+   ],
+   [
+    "PafA kcat/KM (MeP)",
+    "0,768",
+    "0 / 0,32",
+    "1 / 0,81",
+    "5 / 2,10",
+    "0,639"
+   ],
+   [
+    "PafA kchem",
+    "0,591",
+    "1 / 0,72",
+    "1 / 1,79",
+    "7 / 4,66",
+    "0,351"
+   ],
+   [
+    "BglB-556",
+    "0,710",
+    "1 / 0,83",
+    "4 / 2,07",
+    "12 / 5,38",
+    "0,541"
+   ],
+   [
+    "PjxA (model-öncelikli)",
+    "0,617",
+    "2 / 1,14",
+    "3 / 2,86",
+    "10 / 7,43",
+    "0,349"
+   ],
+   [
+    "GDH (3 pozitif)",
+    "0,946",
+    "2 / 0,26",
+    "3 / 0,65",
+    "3 / 1,70",
+    "0,665"
+   ],
+   [
+    "NucB-tekli",
+    "0,709",
+    "0 / 0,08",
+    "0 / 0,19",
+    "1 / 0,50",
+    "0,500"
+   ]
+  ],
+  "cols": [
+   "Set",
+   "AUROC",
+   "Ilk-4 (bulunan/beklenen)",
+   "Ilk-10",
+   "Ilk-26",
+   "Spearman"
+  ]
+ }
+}
