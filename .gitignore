@@ -8,3 +8,7 @@ tests/_work/
 *.log
 .ipynb_checkpoints/
 my_job.json
+# v9: büyük/yerel dosyalar
+*.a3m
+ws_*/
+thermompnn/

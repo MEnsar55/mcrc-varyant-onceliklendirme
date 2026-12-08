@@ -8,6 +8,10 @@ bir **karar-destek ve ölçme çerçevesidir**: kod, eğitilmiş model dosyası,
 > varsayılan sıralama eğitimsiz (sıfır-atış) dil modeli skorudur. Ayrıntı: `docs/MCR-C_Sistem_ve_Neden.pdf`.
 > Depo ekip içi çalışma kopyasıdır; yarışma raporunun metni değildir. Üretimin bir kısmı yapay zekâ destekli yapıldı (`docs/ai_log.md`); yorum ve karar ekibindir.
 
+## Depo düzeni ve kilitler (8 Aralık 2026 güncellemesi)
+
+`main` dondurulmuş referanstır (v0.2.1); geliştirme `dev` dalındadır. Dış doğrulamalar ve v9 bileşenleri için ölçütler **sonuçlardan önce** kilitlenir: kilit dosyaları (`KRITERLER_*.md` + `.sha256`) `validation/locks/` ve `protocols/locks/v9/` altındadır, `python tools/verify_locks.py` bütünlüklerini denetler. Dal ve etiket düzeni, kilit prosedürü ve bu düzenin neyi kanıtlayıp neyi kanıtlamadığı: `docs/GIT_DUZENI.md`. Dış doğrulama sonuçları `validation/results/` altındadır; en önemli iki sonuç GOase (güçsüz, 4 iyileştirici) ve AmiE'dir (ACT ve PR'de ilk 26'da 10 ve 6 iyileştirici; tek enzim, ilişkili okumalar, enzim ve IB etiketleri görülmüş setlerde). Ayrıntı ve sınırlar `validation/results/amie/RESULTS_AmiE.md` dosyasındadır.
+
 ## Hızlı başlangıç
 
 | Ne yapmak istiyorsunuz? | Nasıl |

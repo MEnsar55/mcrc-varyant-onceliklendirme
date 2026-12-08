@@ -1,0 +1,8 @@
+#!/bin/sh
+# Kilit dosyalarının bütünlüğünü commit'ten önce denetler (tools/verify_locks.py).
+# Kurulum (her klonda bir kez):  git config core.hooksPath .githooks
+PY=python
+command -v python >/dev/null 2>&1 || PY=python3
+command -v "$PY" >/dev/null 2>&1 || { echo "uyarı: Python bulunamadı, kilit denetimi atlandı"; exit 0; }
+"$PY" tools/verify_locks.py > /tmp/verify_locks.out 2>&1 || { cat /tmp/verify_locks.out; echo; echo "Commit durduruldu: bir kilit dosyası bozulmuş. Kilit dosyaları değiştirilmez; sapmalar SAPMA_*.md dosyasına yazılır."; exit 1; }
+exit 0
