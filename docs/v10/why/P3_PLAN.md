@@ -1,0 +1,29 @@
+# P3 PLAN: ikame tipi ve yon analizi (hesaptan once yazildi, sonradan duzenlenmeyecek)
+
+Tarih: 2026-12-08. Durum: kesif/betimleme. Hicbir sonuc dogrulama degildir; tum etiketli veriler artik "kesif verisi"dir. Bu planda MCR-C (malonil-CoA redüktaz) etiketleri kullanilmaz. Dondurulmus kod (mcrc_repo, mcrc_git) degistirilmez.
+
+Onceden bilinen (bu planin yazilisindan once okunan) belgeler: v8 S4 raporu (mcrc_scale/v8/S4_RAPOR.md; PafA'da -4 isabet, mutant Gly+Val payi %91,5, kesifte mutant G iyilestirici orani %22,1, PafA'da %2,8), AmiE kilitli sonuc ozeti, EV panel kayit defteri. Bu nedenle S4 hipotezi (kesif tablosu ile hedef bilesim uyumsuzlugu) onceden bilinmektedir; analizler o bilgiyle degil, asagidaki sabit listeyle yapilir.
+
+## 0. Birimler ve iyilestirici tanimi (sabit)
+* Iyilestirici: oran >= 1,5 x WT (ekibin birincil tanimi): PafA, SrIRED, PcIRED, BglB, PjxA, GDH, GOase (good15), EnzyArena (kcat ve kcat/Km, WT degerli, >= 10 varyant, 177 panel), EnzyExtractDB C2 (178 panel), B hatti panelleri (127 varyant; yalniz egitim/betimleme).
+* AmiE: zeta > 0,15 (kilitli birincil, good_primary); duyarlilik zeta > 0,30. Uc substrat (ACT, PR, IB) AYNI enzimdir; havuzlu ozetlerde tek enzim kumesi sayilir, panel agirligi 1/3.
+* ProteinGym: WT referansi yoktur. Vekil etiket: panel icinde y_rank >= 0,95 (ilk %5). Yalnizca pg_type = Activity paneller. Bu etiket "iyilestirici" degil "vekil" diye anilir, ana sonuclarla karistirilmaz; AMIE_PSEAE PG paneli AmiE ile ortustugu icin cikarilir.
+* Bagimsiz birim = enzim kumesi (EV kume dosyasi clusters_ev.json; PG icin clusters_pg.json; GOase ve AmiE kendi kumeleri). SrIRED ve PcIRED tek kume.
+* Panel ici zs: ucr LLR'nin panel ici sira toplami (data.py ile ayni); yuzdelik = sira / n. Verili zs_rank ile tutarlilik kontrol edilir.
+
+## 1. Analizler (hepsi calistirilacak; sonuc ne olursa raporlanir)
+A0 Veri birlestirme ve envanter: birim, kume, n, iyilestirici sayisi, taban orani, mutant aa dagilimi (bilesim). AmiE-EnzyArena ortusmesi (E bayragi) not edilir.
+A1 Sinif duzeyi iyilestirici orani: WT sinifi (6), mutant sinifi (6), 6x6 hucre; ayrica mutant aa (20), WT aa (20), 20x20 (daraltmali). Olcu: "iyilestirici payi artisi" = sum_c obs_c/N_c / sum_c exp_c/N_c (c = en az 1 iyilestirici olan kume, N_c = kumedeki iyilestirici sayisi, exp = panel taban orani x sinifta varyant sayisi). Kume bootstrap B = 2000, tohum crc32. Kaynak gruplari ayri: yogun/doyurucu DMS (PafA, SrIRED+PcIRED, BglB, GOase, AmiE), EnzyArena, C2, PG-vekil. Her bulgu yaninda bagimsiz kume sayisi.
+A2 Fizikokimyasal degisim: Kyte-Doolittle hidropati farki, hacim farki, yuk farki (mutant - WT; magazadaki d_hydro, d_vol, d_chg ile dogrulanir). Bin bazli iyilestirici payi artisi ve panel ici AUROC (kume ortalamasi, kume bootstrap GA). Mutlak degisim da ayri.
+A3 Yon: (a) MSA'si olan uc enzimde (PafA Q9KJX5, SrIRED, BglB) aile konsensusuna dogru (f_mut > f_wt) / uzakta oran farki, LOR'un tek basina AUROC'u, ve "mutant sutun konsensus harfi" gostergesi; (b) tum veride LLR isaretine gore (LLR > 0 dogal yone, < 0 uzaga) iyilestirici orani, uc model ayri.
+A4 Havuzlu sinif oncelinin aktarimi: birakma-bir-enzim-disarida (LOEO) ve kume-disarida (LOCO). Oncel modelleri: M1 6x6 Laplace log-oran (S4 yeniden uretimi), M2 yalniz mutant aa (20, daraltmali), M3 20x20 (WT+mutant toplamsal modele dogru daraltma, guc k = 10 sabit), M4 fizikokimyasal lojistik (hidropati, hacim, yuk, mutlak degerleri; L2 = 1,0 sabit; numpy). Egitim havuzlari: EA, C2, DMS (hedef enzim kumesi haric), PG-vekil, hepsi. Olcu: oncel tek basina AUROC (panel ici), zs AUROC, 4'lu sira toplami (zs + onsel) AUROC farki, kume ortalamasi ve kume bootstrap GA; yogun enzimlerde ilk-26 isabet farki. Ek: zs yuzdeligine agirlik 0,25 / 0,5 / 1 ile birlesim (uc sabit nokta, secim YAPILMAZ).
+A5 S4'un PafA'da neden zarar verdigi: (i) PafA ve kesif mutant bilesimi karsilastirmasi; (ii) 36 hucrede PafA / EA / DMS-disi iyilestirici oranlari ve hucre bazli korelasyon; (iii) S4'un ilk-26'sinda hangi hucre/mutant aa'lar yer aldi, hangi varyantlar zs ilk-26'dan dustu/girdi; (iv) kesif tablosu yalniz DMS verisinden (PafA haric) ogrenilseydi PafA'ya etkisi (tasarim degisikligi degil, tanisal); (v) G ve P ayrimi: tek 'GP' sinifinin kesifte neyi karisirdigi; (vi) kesif (kismi, literatur secilimli) ile doyurucu tarama kompozisyon farkinin etkisi (mutant aa lift korelasyonu, EA ve DMS arasi).
+A6 zs_rank bu egilimleri zaten kodluyor mu: panel ici zs yuzdeligine kosullu (i) siniflandirilmis Mantel-Haenszel benzeri artis (zs ondalik dilimlerine gore tabakali), (ii) kismi Spearman (zs yuzdeligi cikarilmis kalinti), (iii) lojistik regresyonda zs yuzdeligine (dogrusal + kare) sinif degiskenleri eklenince log-olabilirlik artisi (kume ortalamasi), (iv) zs ilk-26/ilk-%1'inin ve iyilestiricilerin mutant aa ve sinif bilesimi.
+A7 Konum mu ikame mi: doyurucu DMS'de konum duzeyi (kendi disinda kalan konum ortalamasi) iyilestirici oraninin AUROC'u ile 20x20 sinif oncelinin AUROC'unu karsilastir; konum ici (konum sabit) sinif AUROC'u.
+A8 Duyarlilik: AmiE zeta > 0,30; iyilestirici esigi 1,0x ve 2,0x (esik varsa); PG ilk %2 ve %10; AmiE'nin tek kume olarak sayilmasi; SrIRED/PcIRED birlikte.
+
+## 2. Istatistik cercevesi
+Hipotez testi karar araci degildir; etki buyuklugu + kume-bootstrap %95 GA. Cok sayida karsilastirma yapildigi icin "anlamli" kelimesi yalniz GA 1'i / 0'i icermiyorsa ve tutarlilik (kume yonu) ile birlikte ve "kesif" etiketiyle kullanilir. Her ifadede bagimsiz enzim kumesi sayisi yazilir. Kumeler enzim bazli; konumlar kume icinde baglantili oldugu icin konum-bootstrap yalniz dense enzimlerde, ikincil.
+
+## 3. Sinirlar (onceden)
+Az bagimsiz enzim (doyurucu DMS: 5 kume), EnzyArena/C2 panelleri kucuk ve literatur secilimli, PG vekil etiketi iyilestirici degil, MSA yalniz 3 enzimde, AmiE tek enzim, SrIRED etiketleri gurultulu, GOase'de 4 iyilestirici.
