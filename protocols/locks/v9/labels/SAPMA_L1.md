@@ -1,0 +1,12 @@
+# SAPMA_L1: kriter dosyasından (KRITERLER_L1_2026-12-08.md) açıklamalar ve sapmalar
+
+Kriter dosyası düzenlenmedi (SHA-256 değişmedi). Aşağıdakiler hesaplamadan önce veya sırasında fark edilen netleştirmeler ve gerçek sapmalardır. Bunlar sonuçları görüldükten sonra yön değiştirmek için kullanılmadı.
+
+1. M4 (GP) için havuz: gömme yalnız PafA, SrIRED, PcIRED'de var, BglB'de yok. M4a ve M4b için P1 havuzu 3 birimdir; "WT referanslı 4 enzimden en az 3'ünde fark >= 0" koşulu, uygulanabilir üç enzimin üçünde de >= 0 olarak uygulandı (kodda need = min(3, uygulanabilir enzim sayısı)). Ek tablo `L1_A_havuz_emb3.csv`, M1, M2, M3'ü de aynı üç enzimde verir (eşit zeminde karşılaştırma).
+2. İyileştirici duyarlılık eşikleri (>= 1,0 ve >= 2,0) kriter dosyasında yazılıydı ama ilk kod sürümünde yoktu; çıktı sütunları (`auroc_t10`, `p5_t10`, `auroc_t20`, `p5_t20`, `hits_t10`, `hits_t20`) ve M1 için seçilen lambda (info sütunu) sonradan eklendi. Eklemeden sonra tüm birincil havuz sonuçları yeniden üretildi ve ilk sürümle birebir aynı bulundu (en büyük mutlak fark 0, helps bayrakları aynı). Yani kod eklemesi birincil sayıları değiştirmedi.
+3. İlk tam koşu tamamlanmadan öldürüldü: her işçi süreci ProteinGym deposunu (166 MB) yeniden okuyordu (yalnız başarım hatası). Hiçbir sonuç görülmeden düzeltildi (paneller ana süreçte kurulup işçilere nesne olarak verildi). Hesap yöntemi değişmedi.
+4. Karışık tur 1 (X): m = k // 4 alt yarı rastgele (k = 8 için 2, k = 16 için 4) ve k - m üst zs_rank. Alt yarı: zs_rank yüzdeliği < 0,5 ve üst gruptan farklı.
+5. B'de M4 gömmesi olmayan panellerde (BglB, NucB, ProteinGym) çalışmaz; çıktıda yalnız tur 1 satırı vardır, havuz hesabında tur 2 ve 3 kullanıldığı için M4 bu panellerde yer almaz.
+6. GOase atlama kuralı (kriter bölüm 8'e netleştirme, GOase'a bakmadan yazıldı): zorunlu sütunlardan birinde eksik değer içeren satırların oranı > %5 ise adım atlanır, değilse eksik satırlar atılır ve sayısı bildirilir. GOase için gömme dosyası yoktur, bu yüzden M4a/M4b GOase'ta uygulanamaz (gömme üretmek ek GPU/CPU işi gerektirir ve onay adımının kapsamı dışında bırakıldı).
+7. P2 (ProteinGym Activity dahil) havuzunda her UniProt bir birimdir; panel boyutu 3000 ile sınırlı depo kopyası kullanıldı (`store_pgfull.pkl`), yani büyük paneller alt örnektir. ProteinGym panellerinin bir kısmı enzim değildir (ör. kanal, reseptör) ve "Activity" etiketi tahlile göre değişir; P2 yalnız duyarlılıktır.
+8. Çoklu karşılaştırma düzeltmesi kriter dosyasında bilerek yoktur. Tek hücrede görülen "yardım ediyor" bayrakları zayıf kanıt olarak okunur.
